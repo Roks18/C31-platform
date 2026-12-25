@@ -1,0 +1,30 @@
+{
+    "value":  [
+                  {
+                      "display_order":  1,
+                      "name_original":  "Holberton Tools",
+                      "source":  "HOLBERTON_5_RUBRIQUES_COMPLETE.json"
+                  },
+                  {
+                      "display_order":  2,
+                      "name_original":  "S.E.I.P. - Trimester 1",
+                      "source":  "HOLBERTON_5_RUBRIQUES_COMPLETE.json"
+                  },
+                  {
+                      "display_order":  3,
+                      "name_original":  "S.E.I.P. - AI introduction",
+                      "source":  "HOLBERTON_5_RUBRIQUES_COMPLETE.json"
+                  },
+                  {
+                      "display_order":  4,
+                      "name_original":  "S.E.I.P. - Integration Projects",
+                      "source":  "HOLBERTON_5_RUBRIQUES_COMPLETE.json"
+                  },
+                  {
+                      "display_order":  5,
+                      "name_original":  "S.E.I.P. - Advanced Topics",
+                      "source":  "HOLBERTON_5_RUBRIQUES_COMPLETE.json"
+                  }
+              ],
+    "Count":  5
+}

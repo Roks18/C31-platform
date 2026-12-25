@@ -1,0 +1,4018 @@
+[
+  {
+    "id": "37283",
+    "projectParentId": "3814",
+    "title": "Task: Quiz time ! | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37283",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22115",
+    "projectParentId": "2437",
+    "title": "Task: Opening | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22115",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22116",
+    "projectParentId": "2437",
+    "title": "Task: Saving | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22116",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22122",
+    "projectParentId": "2437",
+    "title": "Task: Create your answer directory | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22122",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22117",
+    "projectParentId": "2437",
+    "title": "Task: Cutting | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22117",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22118",
+    "projectParentId": "2437",
+    "title": "Task: Pasting | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22118",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22119",
+    "projectParentId": "2437",
+    "title": "Task: Searching | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22119",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22120",
+    "projectParentId": "2437",
+    "title": "Task: Undoing | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22120",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22121",
+    "projectParentId": "2437",
+    "title": "Task: Quitting | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22121",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22123",
+    "projectParentId": "2438",
+    "title": "Task: Create your answer directory | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22123",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22124",
+    "projectParentId": "2438",
+    "title": "Task: Inserting | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22124",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22125",
+    "projectParentId": "2438",
+    "title": "Task: Cutting | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22125",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22126",
+    "projectParentId": "2438",
+    "title": "Task: Pasting | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22126",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22127",
+    "projectParentId": "2438",
+    "title": "Task: Undoing | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22127",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22128",
+    "projectParentId": "2438",
+    "title": "Task: Exiting | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22128",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22129",
+    "projectParentId": "2438",
+    "title": "Task: Beginning of the line | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22129",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22130",
+    "projectParentId": "2438",
+    "title": "Task: End of the line | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22130",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22108",
+    "projectParentId": "2436",
+    "title": "Task: Create me! | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22108",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22109",
+    "projectParentId": "2436",
+    "title": "Task: More of me | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22109",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22110",
+    "projectParentId": "2436",
+    "title": "Task: To old | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22110",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22111",
+    "projectParentId": "2436",
+    "title": "Task: Not here | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22111",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35311",
+    "projectParentId": "3607",
+    "title": "Task: Launch the Sandbox | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35311",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22112",
+    "projectParentId": "2436",
+    "title": "Task: Not anymore | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22112",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22113",
+    "projectParentId": "2436",
+    "title": "Task: Organization is key! | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22113",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "22114",
+    "projectParentId": "2436",
+    "title": "Task: No need | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/22114",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35312",
+    "projectParentId": "3607",
+    "title": "Task: Welcome Screen Setup | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35312",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35313",
+    "projectParentId": "3607",
+    "title": "Task: Open the `/root` Folder | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35313",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35314",
+    "projectParentId": "3607",
+    "title": "Task: Open a New Terminal | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35314",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35315",
+    "projectParentId": "3607",
+    "title": "Task: Use the Integrated Terminal | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35315",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35316",
+    "projectParentId": "3607",
+    "title": "Task: Install a Package | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35316",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35317",
+    "projectParentId": "3607",
+    "title": "Task: Explore Extensions | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35317",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35318",
+    "projectParentId": "3607",
+    "title": "Task: Learn Essential Shortcuts | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35318",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35329",
+    "projectParentId": "3608",
+    "title": "Task: Meet and Greet with the AI Assistant | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35329",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35330",
+    "projectParentId": "3608",
+    "title": "Task: Summary for documentation | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35330",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35331",
+    "projectParentId": "3608",
+    "title": "Task: Learn a New Concept from Scratch | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35331",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35332",
+    "projectParentId": "3608",
+    "title": "Task: Shell Basics | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35332",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35333",
+    "projectParentId": "3608",
+    "title": "Task: Describe and Diagnose a Simple Error | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35333",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35334",
+    "projectParentId": "3608",
+    "title": "Task: Clarify Two Similar Concepts | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35334",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35335",
+    "projectParentId": "3608",
+    "title": "Task: Ask AI to Review Your Thinking | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35335",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35336",
+    "projectParentId": "3608",
+    "title": "Task: Use the AI to Investigate an Environment Issue | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35336",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35337",
+    "projectParentId": "3608",
+    "title": "Task: Understand a Compilation Error | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35337",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35338",
+    "projectParentId": "3608",
+    "title": "Task: Investigate a Segmentation Fault | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35338",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35339",
+    "projectParentId": "3608",
+    "title": "Task: Decode a Shell Script Error | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35339",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35833",
+    "projectParentId": "3642",
+    "title": "Task: Explore the Scratch Environment | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35833",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35834",
+    "projectParentId": "3642",
+    "title": "Task: Make Your Sprite Move and Speak | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35834",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35835",
+    "projectParentId": "3642",
+    "title": "Task: Add Repetition and Turning | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35835",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35836",
+    "projectParentId": "3642",
+    "title": "Task: Create a Simple Scene | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35836",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35837",
+    "projectParentId": "3642",
+    "title": "Task: Save and Share | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35837",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35838",
+    "projectParentId": "3642",
+    "title": "Task: Combine Events | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35838",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35839",
+    "projectParentId": "3642",
+    "title": "Task: Validate your understanding | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35839",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35994",
+    "projectParentId": "3674",
+    "title": "Task: Understanding Computational Thinking | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35994",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37047",
+    "projectParentId": "3674",
+    "title": "Task: Decomposition | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37047",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37048",
+    "projectParentId": "3674",
+    "title": "Task: Pattern Recognition | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37048",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37049",
+    "projectParentId": "3674",
+    "title": "Task: Decomposition in Practice: Template Completion | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37049",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37053",
+    "projectParentId": "3674",
+    "title": "Task: Abstraction in Practice: Build a Minimal Model | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37053",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37054",
+    "projectParentId": "3674",
+    "title": "Task: Algorithmic Thinking in Practice: Assemble a Decision-Based Algorithm | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37054",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37055",
+    "projectParentId": "3674",
+    "title": "Task: Algorithms with Loops in Practice: Assemble a Repetition Structure | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37055",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37056",
+    "projectParentId": "3674",
+    "title": "Task: Flowchart | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37056",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37282",
+    "projectParentId": "3813",
+    "title": "Task: Quiz time ! | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37282",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35847",
+    "projectParentId": "3643",
+    "title": "Task: Prepare Your Scene | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35847",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35848",
+    "projectParentId": "3643",
+    "title": "Task: Send a Broadcast Message | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35848",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35849",
+    "projectParentId": "3643",
+    "title": "Task: Respond to a Broadcast | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35849",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35850",
+    "projectParentId": "3643",
+    "title": "Task: Add a Conversation Chain | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35850",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35851",
+    "projectParentId": "3643",
+    "title": "Task: Animate the Sprites During Conversation | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35851",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35852",
+    "projectParentId": "3643",
+    "title": "Task: Create a Scene Transition | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35852",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35853",
+    "projectParentId": "3643",
+    "title": "Task: Validate your knowledge | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35853",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35854",
+    "projectParentId": "3644",
+    "title": "Task: Set Up the Game Scene | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35854",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35855",
+    "projectParentId": "3644",
+    "title": "Task: Make the Sprite Follow the Mouse Pointer | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35855",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35856",
+    "projectParentId": "3644",
+    "title": "Task: Prevent the Sprite from Getting Stuck | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35856",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35857",
+    "projectParentId": "3644",
+    "title": "Task: Add a Reaction When Close to the Mouse | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35857",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35858",
+    "projectParentId": "3644",
+    "title": "Task: Add Randomized Behavior | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35858",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35859",
+    "projectParentId": "3644",
+    "title": "Task: Add a Second Sprite That Escapes | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35859",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35860",
+    "projectParentId": "3644",
+    "title": "Task: Validate your knowledge | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35860",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35861",
+    "projectParentId": "3645",
+    "title": "Task: Enable the Pen Extension | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35861",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35862",
+    "projectParentId": "3645",
+    "title": "Task: Make the Sprite Draw with Motion | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35862",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35863",
+    "projectParentId": "3645",
+    "title": "Task: Control the Drawing with the Mouse | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35863",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35864",
+    "projectParentId": "3645",
+    "title": "Task: Change Pen Color and Size | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35864",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35865",
+    "projectParentId": "3645",
+    "title": "Task: Implement an Eraser Mode | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35865",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35866",
+    "projectParentId": "3645",
+    "title": "Task: Add a â€œClear Canvasâ€ Key | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35866",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35867",
+    "projectParentId": "3645",
+    "title": "Task: Validate your knowledge | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35867",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35840",
+    "projectParentId": "3647",
+    "title": "Task: Review Drawing with Loops | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35840",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35841",
+    "projectParentId": "3647",
+    "title": "Task: Make the Polygon Shape Dynamic | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35841",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35842",
+    "projectParentId": "3647",
+    "title": "Task: Ask the User for Input | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35842",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35843",
+    "projectParentId": "3647",
+    "title": "Task: Create a Custom Block | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35843",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35844",
+    "projectParentId": "3647",
+    "title": "Task: Handle Invalid Inputs | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35844",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35845",
+    "projectParentId": "3647",
+    "title": "Task: Draw Nested Polygons | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35845",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35868",
+    "projectParentId": "3648",
+    "title": "Task: Create the Game Variables | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35868",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35846",
+    "projectParentId": "3647",
+    "title": "Task: Validate your knowledge | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35846",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35869",
+    "projectParentId": "3648",
+    "title": "Task: Generate a Random Secret Number | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35869",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35870",
+    "projectParentId": "3648",
+    "title": "Task: Ask the Player for a Guess | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35870",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35871",
+    "projectParentId": "3648",
+    "title": "Task: Add Range Selection | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35871",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35872",
+    "projectParentId": "3648",
+    "title": "Task: Add Sound and Visual Feedback | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35872",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35873",
+    "projectParentId": "3648",
+    "title": "Task: Add Limited Attempts | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35873",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35874",
+    "projectParentId": "3648",
+    "title": "Task: Validate your knowledge | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35874",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36020",
+    "projectParentId": "3676",
+    "title": "Task: Von Neumann Architecture: Understanding Execution | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36020",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36021",
+    "projectParentId": "3676",
+    "title": "Task: CPU Cycle Simulation (Introductory, Linear Program) | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36021",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36022",
+    "projectParentId": "3676",
+    "title": "Task: CPU Loop Simulation (Program with Conditional Jump) | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36022",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36023",
+    "projectParentId": "3676",
+    "title": "Task: Binary Representation | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36023",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36024",
+    "projectParentId": "3676",
+    "title": "Task: Hexadecimal Representation | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36024",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36025",
+    "projectParentId": "3676",
+    "title": "Task: ASCII Representation | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36025",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36026",
+    "projectParentId": "3676",
+    "title": "Task: One File, Many Meanings â€” Interpreting Binary Data | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36026",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36028",
+    "projectParentId": "3676",
+    "title": "Task: Operating System Responsibilities and Filesystem Paths | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36028",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36029",
+    "projectParentId": "3676",
+    "title": "Task: Programs, Processes, and Simple CPU Scheduling | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36029",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36030",
+    "projectParentId": "3676",
+    "title": "Task: What Happens When You Run a Program? | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36030",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36054",
+    "projectParentId": "3683",
+    "title": "Task: Print Numbers 1, 2, 3 Using a Loop | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36054",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36055",
+    "projectParentId": "3683",
+    "title": "Task: Making a Decision with a Condition | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36055",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36056",
+    "projectParentId": "3683",
+    "title": "Task: Comparing Two Values with Multiple Outcomes | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36056",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36057",
+    "projectParentId": "3683",
+    "title": "Task: Summation with a Loop | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36057",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36058",
+    "projectParentId": "3683",
+    "title": "Task: Computing a Factorial | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36058",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35247",
+    "projectParentId": "3598",
+    "title": "Task: Initial Setup | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35247",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35249",
+    "projectParentId": "3598",
+    "title": "Task: First Commits | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35249",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35248",
+    "projectParentId": "3598",
+    "title": "Task: Push and Pull with Remote Repository | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35248",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35250",
+    "projectParentId": "3598",
+    "title": "Task: Branch Creation | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35250",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35251",
+    "projectParentId": "3598",
+    "title": "Task: Merge and Conflict Resolution | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35251",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35252",
+    "projectParentId": "3598",
+    "title": "Task: Rollback to a Previous Version | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35252",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "35253",
+    "projectParentId": "3598",
+    "title": "Task: Complete Workflow | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/35253",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36097",
+    "projectParentId": "3691",
+    "title": "Task: Creating Workspace Branches | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36097",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36098",
+    "projectParentId": "3691",
+    "title": "Task: Independent Document Editing | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36098",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36100",
+    "projectParentId": "3691",
+    "title": "Task: Merging Changes and Tagging a Release | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36100",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36101",
+    "projectParentId": "3691",
+    "title": "Task: Conflict Creation and Resolution | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36101",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36102",
+    "projectParentId": "3691",
+    "title": "Task: Creating a Final Release and Updating the Changelog | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36102",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36096",
+    "projectParentId": "3691",
+    "title": "Task: Fork and Clone | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36096",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36099",
+    "projectParentId": "3691",
+    "title": "Task: Creating Pull Requests and Reviews | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36099",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "18403",
+    "projectParentId": "2019",
+    "title": "Task: Where am I? | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18403",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18404",
+    "projectParentId": "2019",
+    "title": "Task: Whatâ€™s in there? | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18404",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18413",
+    "projectParentId": "2019",
+    "title": "Task: There is no place like home | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18413",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18405",
+    "projectParentId": "2019",
+    "title": "Task: The long format | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18405",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18406",
+    "projectParentId": "2019",
+    "title": "Task: I love numbers | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18406",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18411",
+    "projectParentId": "2019",
+    "title": "Task: Hidden files | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18411",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18408",
+    "projectParentId": "2019",
+    "title": "Task: Betty in my first directory | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18408",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18407",
+    "projectParentId": "2019",
+    "title": "Task: Welcome | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18407",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18409",
+    "projectParentId": "2019",
+    "title": "Task: Bye bye Betty | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18409",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18415",
+    "projectParentId": "2019",
+    "title": "Task: Lists | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18415",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18414",
+    "projectParentId": "2019",
+    "title": "Task: Back to the future | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18414",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18410",
+    "projectParentId": "2019",
+    "title": "Task: Bye bye My first directory | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18410",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18418",
+    "projectParentId": "2019",
+    "title": "Task: Copy HTML files | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18418",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18416",
+    "projectParentId": "2019",
+    "title": "Task: File type | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18416",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18417",
+    "projectParentId": "2019",
+    "title": "Task: We are symbols, and inhabit symbols | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18417",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18419",
+    "projectParentId": "2019",
+    "title": "Task: Letâ€™s move | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18419",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18421",
+    "projectParentId": "2019",
+    "title": "Task: Tree | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18421",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18420",
+    "projectParentId": "2019",
+    "title": "Task: Clean Emacs | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18420",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18423",
+    "projectParentId": "2020",
+    "title": "Task: Who am I | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18423",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18424",
+    "projectParentId": "2020",
+    "title": "Task: My name is Betty | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18424",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18425",
+    "projectParentId": "2020",
+    "title": "Task: Groups | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18425",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18426",
+    "projectParentId": "2020",
+    "title": "Task: New owner | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18426",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18441",
+    "projectParentId": "2020",
+    "title": "Task: Empty! | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18441",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18427",
+    "projectParentId": "2020",
+    "title": "Task: Execute | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18427",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18428",
+    "projectParentId": "2020",
+    "title": "Task: Multiple permissions | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18428",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18429",
+    "projectParentId": "2020",
+    "title": "Task: Everybody! | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18429",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18430",
+    "projectParentId": "2020",
+    "title": "Task: James Bond | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18430",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18431",
+    "projectParentId": "2020",
+    "title": "Task: John Doe | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18431",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18432",
+    "projectParentId": "2020",
+    "title": "Task: Look in the mirror | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18432",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18433",
+    "projectParentId": "2020",
+    "title": "Task: Directories | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18433",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18435",
+    "projectParentId": "2020",
+    "title": "Task: Change group | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18435",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18434",
+    "projectParentId": "2020",
+    "title": "Task: More directories | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18434",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18436",
+    "projectParentId": "2020",
+    "title": "Task: Owner and group | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18436",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18437",
+    "projectParentId": "2020",
+    "title": "Task: Symbolic links | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18437",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18438",
+    "projectParentId": "2020",
+    "title": "Task: If only | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18438",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18442",
+    "projectParentId": "2021",
+    "title": "Task: Hello World | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18442",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18456",
+    "projectParentId": "2021",
+    "title": "Task: Confused smiley | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18456",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18443",
+    "projectParentId": "2021",
+    "title": "Task: Let's display a file | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18443",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18444",
+    "projectParentId": "2021",
+    "title": "Task: What about 2? | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18444",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18445",
+    "projectParentId": "2021",
+    "title": "Task: Last lines of a file | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18445",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18446",
+    "projectParentId": "2021",
+    "title": "Task: I'd prefer the first ones actually | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18446",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18457",
+    "projectParentId": "2021",
+    "title": "Task: Line #2 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18457",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18455",
+    "projectParentId": "2021",
+    "title": "Task: It is a good file that cuts iron without making a noise | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18455",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18458",
+    "projectParentId": "2021",
+    "title": "Task: Save current state of directory | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18458",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18459",
+    "projectParentId": "2021",
+    "title": "Task: Duplicate last line | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18459",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18460",
+    "projectParentId": "2021",
+    "title": "Task: No more javascript | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18460",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18454",
+    "projectParentId": "2021",
+    "title": "Task: Don't just count your directories, make your directories count | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18454",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18462",
+    "projectParentId": "2021",
+    "title": "Task: Being unique is better than being perfect | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18462",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18447",
+    "projectParentId": "2021",
+    "title": "Task: It must be in that file | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18447",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18461",
+    "projectParentId": "2021",
+    "title": "Task: Whatâ€™s new | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18461",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18448",
+    "projectParentId": "2021",
+    "title": "Task: Count that word | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18448",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18449",
+    "projectParentId": "2021",
+    "title": "Task: What's next? | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18449",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18450",
+    "projectParentId": "2021",
+    "title": "Task: I hate bins | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18450",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18451",
+    "projectParentId": "2021",
+    "title": "Task: Letters only please | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18451",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18463",
+    "projectParentId": "2021",
+    "title": "Task: A to Z | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18463",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18464",
+    "projectParentId": "2021",
+    "title": "Task: Without C, you would live in hiago | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18464",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18465",
+    "projectParentId": "2021",
+    "title": "Task: esreveR | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18465",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18466",
+    "projectParentId": "2021",
+    "title": "Task: DJ Cut Killer | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18466",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18452",
+    "projectParentId": "2021",
+    "title": "Task: Empty casks make the most noise | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18452",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18453",
+    "projectParentId": "2021",
+    "title": "Task: A gif is worth ten thousand words | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18453",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18467",
+    "projectParentId": "2021",
+    "title": "Task: Acrostic | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18467",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36115",
+    "projectParentId": "3694",
+    "title": "Task: Computing Environment | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36115",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "18468",
+    "projectParentId": "2021",
+    "title": "Task: The biggest fan | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18468",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36116",
+    "projectParentId": "3694",
+    "title": "Task: Identifying Development Challenges | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36116",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36117",
+    "projectParentId": "3694",
+    "title": "Task: Preparing the Local Environment | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36117",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36119",
+    "projectParentId": "3694",
+    "title": "Task: Inspecting Images and Containers | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36119",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36118",
+    "projectParentId": "3694",
+    "title": "Task: Pulling and Running a Basic Container | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36118",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36120",
+    "projectParentId": "3694",
+    "title": "Task: Creating a Custom Dockerfile | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36120",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36121",
+    "projectParentId": "3694",
+    "title": "Task: Observing Docker Build Cache Behavior | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36121",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36122",
+    "projectParentId": "3694",
+    "title": "Task: Understanding the Container Lifecycle | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36122",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36123",
+    "projectParentId": "3694",
+    "title": "Task: Volumes and Persistence Basics | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36123",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36124",
+    "projectParentId": "3694",
+    "title": "Task: Cleaning Up the Docker System State | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36124",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "18478",
+    "projectParentId": "2022",
+    "title": "Task: Hello you | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18478",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18477",
+    "projectParentId": "2022",
+    "title": "Task: <o> | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18477",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18479",
+    "projectParentId": "2022",
+    "title": "Task: The path to success is to take massive, determined action | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18479",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18480",
+    "projectParentId": "2022",
+    "title": "Task: If the path be beautiful, let us not ask where it leads | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18480",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18481",
+    "projectParentId": "2022",
+    "title": "Task: Global variables | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18481",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18482",
+    "projectParentId": "2022",
+    "title": "Task: Local variables | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18482",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18483",
+    "projectParentId": "2022",
+    "title": "Task: Local variable | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18483",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18484",
+    "projectParentId": "2022",
+    "title": "Task: Global variable | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18484",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18471",
+    "projectParentId": "2022",
+    "title": "Task: Every addition to true knowledge is an addition to human power | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18471",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18473",
+    "projectParentId": "2022",
+    "title": "Task: Love is anterior to life, posterior to death, initial of creation, and the exponent of breath | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18473",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18472",
+    "projectParentId": "2022",
+    "title": "Task: Divide and rule | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18472",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18474",
+    "projectParentId": "2022",
+    "title": "Task: There are 10 types of people in the world -- Those who understand binary, and those who don't | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18474",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18485",
+    "projectParentId": "2022",
+    "title": "Task: Combination | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18485",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18487",
+    "projectParentId": "2022",
+    "title": "Task: Floats | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18487",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18469",
+    "projectParentId": "2022",
+    "title": "Task: Everyone is a proponent of strong encryption | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18469",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18475",
+    "projectParentId": "2022",
+    "title": "Task: Decimal to Hexadecimal | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18475",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18470",
+    "projectParentId": "2022",
+    "title": "Task: The eggs of the brood need to be an odd number | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18470",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "37284",
+    "projectParentId": "3815",
+    "title": "Task: Quiz time ! | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37284",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "18476",
+    "projectParentId": "2022",
+    "title": "Task: I'm an instant star. Just add water and stir. | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18476",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "18486",
+    "projectParentId": "2022",
+    "title": "Task: What happens when you type ls *.c | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/18486",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "19883",
+    "projectParentId": "2151",
+    "title": "Task: Compiler | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19883",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19882",
+    "projectParentId": "2151",
+    "title": "Task: Preprocessor | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19882",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19884",
+    "projectParentId": "2151",
+    "title": "Task: Assembler | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19884",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19885",
+    "projectParentId": "2151",
+    "title": "Task: Name | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19885",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19879",
+    "projectParentId": "2151",
+    "title": "Task: Hello, puts | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19879",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19880",
+    "projectParentId": "2151",
+    "title": "Task: Hello, printf | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19880",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19886",
+    "projectParentId": "2151",
+    "title": "Task: Size is not grandeur, and territory does not make a nation | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19886",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19888",
+    "projectParentId": "2151",
+    "title": "Task: Intel | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19888",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19881",
+    "projectParentId": "2151",
+    "title": "Task: UNIX is basically a simple operating system, but you have to be a genius to understand the simplicity | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19881",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19887",
+    "projectParentId": "2151",
+    "title": "Task: What happens when you type gcc main.c | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19887",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "19889",
+    "projectParentId": "2152",
+    "title": "Task: Positive anything is better than negative nothing | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19889",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19890",
+    "projectParentId": "2152",
+    "title": "Task: The last digit | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19890",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19891",
+    "projectParentId": "2152",
+    "title": "Task: I sometimes suffer from insomnia. And when I can't fall asleep, I play what I call the alphabet game | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19891",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19902",
+    "projectParentId": "2152",
+    "title": "Task: alphABET | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19902",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19892",
+    "projectParentId": "2152",
+    "title": "Task: When I was having that alphabet soup, I never thought that it would pay off | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19892",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19893",
+    "projectParentId": "2152",
+    "title": "Task: Numbers | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19893",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19895",
+    "projectParentId": "2152",
+    "title": "Task: Smile in the mirror | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19895",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19894",
+    "projectParentId": "2152",
+    "title": "Task: Numberz | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19894",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19897",
+    "projectParentId": "2152",
+    "title": "Task: Patience, persistence and perspiration make an unbeatable combination for success | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19897",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19896",
+    "projectParentId": "2152",
+    "title": "Task: Hexadecimal | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19896",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19899",
+    "projectParentId": "2152",
+    "title": "Task: Inventing is a combination of brains and materials. The more brains you use, the less material you need | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19899",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19900",
+    "projectParentId": "2152",
+    "title": "Task: The success combination in business is: Do what you do better... and: do more of what you do... | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19900",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19903",
+    "projectParentId": "2153",
+    "title": "Task: _putchar | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19903",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19901",
+    "projectParentId": "2152",
+    "title": "Task: Software is eating the World | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19901",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19904",
+    "projectParentId": "2153",
+    "title": "Task: I sometimes suffer from insomnia. And when I can't fall asleep, I play what I call the alphabet game | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19904",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19905",
+    "projectParentId": "2153",
+    "title": "Task: 10 x alphabet | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19905",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19906",
+    "projectParentId": "2153",
+    "title": "Task: islower | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19906",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19908",
+    "projectParentId": "2153",
+    "title": "Task: Sign | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19908",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19907",
+    "projectParentId": "2153",
+    "title": "Task: isalpha | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19907",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19909",
+    "projectParentId": "2153",
+    "title": "Task: There is no such thing as absolute value in this world. You can only estimate what a thing is worth to you | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19909",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19910",
+    "projectParentId": "2153",
+    "title": "Task: There are only 3 colors, 10 digits, and 7 notes; it's what we do with them that's important | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19910",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19911",
+    "projectParentId": "2153",
+    "title": "Task: I'm federal agent Jack Bauer, and today is the longest day of my life | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19911",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19912",
+    "projectParentId": "2153",
+    "title": "Task: Learn your times table | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19912",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19913",
+    "projectParentId": "2153",
+    "title": "Task: a + b | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19913",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19914",
+    "projectParentId": "2153",
+    "title": "Task: 98 Battery Street, the OG | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19914",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19915",
+    "projectParentId": "2153",
+    "title": "Task: The World looks like a multiplication-table, or a mathematical equation, which, turn it how you will, balances itself | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19915",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19916",
+    "projectParentId": "2153",
+    "title": "Task: Nature made the natural numbers; All else is the work of women | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19916",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19917",
+    "projectParentId": "2153",
+    "title": "Task: In computer class, the first assignment was to write a program to print the first 100 Fibonacci numbers. Instead, I wrote a program that would steal passwords of students. My teacher gave me an A | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19917",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19918",
+    "projectParentId": "2153",
+    "title": "Task: Even Liber Abbaci | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19918",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36128",
+    "projectParentId": "3695",
+    "title": "Task: Debugging a Counting Function | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36128",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19919",
+    "projectParentId": "2153",
+    "title": "Task: In computer class, the first assignment was to write a program to print the first 100 Fibonacci numbers. Instead, I wrote a program that would steal passwords of students. My teacher gave me an A+ | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19919",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36129",
+    "projectParentId": "3695",
+    "title": "Task: Debugging Nested Loops | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36129",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36130",
+    "projectParentId": "3695",
+    "title": "Task: Debugging State Across Function Calls | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36130",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36202",
+    "projectParentId": "3709",
+    "title": "Task: Baseline Execution Measurement | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36202",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36203",
+    "projectParentId": "3709",
+    "title": "Task: Algorithmic Efficiency Comparison | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36203",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36204",
+    "projectParentId": "3709",
+    "title": "Task: Controlled Instrumentation Experiment | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36204",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36205",
+    "projectParentId": "3709",
+    "title": "Task: Written Report | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36205",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "19920",
+    "projectParentId": "2154",
+    "title": "Task: isupper | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19920",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19921",
+    "projectParentId": "2154",
+    "title": "Task: isdigit | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19921",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19922",
+    "projectParentId": "2154",
+    "title": "Task: Collaboration is multiplication | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19922",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19923",
+    "projectParentId": "2154",
+    "title": "Task: The numbers speak for themselves | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19923",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19924",
+    "projectParentId": "2154",
+    "title": "Task: I believe in numbers and signs | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19924",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19925",
+    "projectParentId": "2154",
+    "title": "Task: Numbers constitute the only universal language | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19925",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19926",
+    "projectParentId": "2154",
+    "title": "Task: The shortest distance between two points is a straight line | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19926",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19927",
+    "projectParentId": "2154",
+    "title": "Task: I feel like I am diagonally parked in a parallel universe | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19927",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19928",
+    "projectParentId": "2154",
+    "title": "Task: You are so much sunshine in every square inch | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19928",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19929",
+    "projectParentId": "2154",
+    "title": "Task: Fizz-Buzz | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19929",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19930",
+    "projectParentId": "2154",
+    "title": "Task: The problem of distinguishing prime numbers from composite numbers and of resolving the latter into their prime factors is known to be one of the most important and useful in arithmetic | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19930",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19931",
+    "projectParentId": "2154",
+    "title": "Task: Triangles | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19931",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19932",
+    "projectParentId": "2154",
+    "title": "Task: Numbers have life; they're not just symbols on paper | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19932",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19934",
+    "projectParentId": "2155",
+    "title": "Task: 98 Battery st. | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19934",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19935",
+    "projectParentId": "2155",
+    "title": "Task: Don't swap horses in crossing a stream | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19935",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19936",
+    "projectParentId": "2155",
+    "title": "Task: This report, by its very length, defends itself against the risk of being read | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19936",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19937",
+    "projectParentId": "2155",
+    "title": "Task: I do not fear computers. I fear the lack of them | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19937",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19938",
+    "projectParentId": "2155",
+    "title": "Task: I can only go one way. I've not got a reverse gear | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19938",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19939",
+    "projectParentId": "2155",
+    "title": "Task: A good engineer thinks in reverse and asks himself about the stylistic consequences of the components and systems he proposes | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19939",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19940",
+    "projectParentId": "2155",
+    "title": "Task: Half the lies they tell about me aren't true | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19940",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19941",
+    "projectParentId": "2155",
+    "title": "Task: Winning is only half of it. Having fun is the other half | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19941",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19942",
+    "projectParentId": "2155",
+    "title": "Task: Arrays are not pointers | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19942",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19943",
+    "projectParentId": "2155",
+    "title": "Task: strcpy | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19943",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19944",
+    "projectParentId": "2155",
+    "title": "Task: Great leaders are willing to sacrifice the numbers to save the people. Poor leaders sacrifice the people to save the numbers | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19944",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19946",
+    "projectParentId": "2156",
+    "title": "Task: strcat | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19946",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19947",
+    "projectParentId": "2156",
+    "title": "Task: strncat | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19947",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19945",
+    "projectParentId": "2155",
+    "title": "Task: Don't hate the hacker, hate the code | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19945",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19948",
+    "projectParentId": "2156",
+    "title": "Task: strncpy | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19948",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19949",
+    "projectParentId": "2156",
+    "title": "Task: strcmp | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19949",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19950",
+    "projectParentId": "2156",
+    "title": "Task: I am a kind of paranoid in reverse. I suspect people of plotting to make me happy | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19950",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19951",
+    "projectParentId": "2156",
+    "title": "Task: Always look up | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19951",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19952",
+    "projectParentId": "2156",
+    "title": "Task: Expect the best. Prepare for the worst. Capitalize on what comes | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19952",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19953",
+    "projectParentId": "2156",
+    "title": "Task: Mozart composed his music not for the elite, but for everybody | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19953",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19954",
+    "projectParentId": "2156",
+    "title": "Task: rot13 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19954",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19955",
+    "projectParentId": "2156",
+    "title": "Task: Numbers have life; they're not just symbols on paper | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19955",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19956",
+    "projectParentId": "2156",
+    "title": "Task: A dream doesn't become reality through magic; it takes sweat, determination and hard work | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19956",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19957",
+    "projectParentId": "2156",
+    "title": "Task: It is the addition of strangeness to beauty that constitutes the romantic character in art | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19957",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19958",
+    "projectParentId": "2156",
+    "title": "Task: Noise is a buffer, more effective than cubicles or booth walls | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19958",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19960",
+    "projectParentId": "2157",
+    "title": "Task: memset | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19960",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19961",
+    "projectParentId": "2157",
+    "title": "Task: memcpy | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19961",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19962",
+    "projectParentId": "2157",
+    "title": "Task: strchr | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19962",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19963",
+    "projectParentId": "2157",
+    "title": "Task: strspn | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19963",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19964",
+    "projectParentId": "2157",
+    "title": "Task: strpbrk | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19964",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19965",
+    "projectParentId": "2157",
+    "title": "Task: strstr | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19965",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19968",
+    "projectParentId": "2157",
+    "title": "Task: Chess is mental torture | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19968",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19969",
+    "projectParentId": "2157",
+    "title": "Task: The line of life is a ragged diagonal between duty and desire | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19969",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19970",
+    "projectParentId": "2157",
+    "title": "Task: Double pointer, double fun | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19970",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19959",
+    "projectParentId": "2157",
+    "title": "Task: My primary goal of hacking was the intellectual curiosity, the seduction of adventure | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19959",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19989",
+    "projectParentId": "2161",
+    "title": "Task: Float like a butterfly, sting like a bee | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19989",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19990",
+    "projectParentId": "2161",
+    "title": "Task: The woman who has no imagination has no wings | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19990",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19992",
+    "projectParentId": "2161",
+    "title": "Task: If you even dream of beating me you'd better wake up and apologize | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19992",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19991",
+    "projectParentId": "2161",
+    "title": "Task: He who is not courageous enough to take risks will accomplish nothing in life | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19991",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19994",
+    "projectParentId": "2161",
+    "title": "Task: It isn't the mountains ahead to climb that wear you out; it's the pebble in your shoe | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19994",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19993",
+    "projectParentId": "2161",
+    "title": "Task: It's not bragging if you can back it up | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19993",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19995",
+    "projectParentId": "2161",
+    "title": "Task: I will show you how great I am | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19995",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19996",
+    "projectParentId": "2162",
+    "title": "Task: Trust no one | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19996",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19998",
+    "projectParentId": "2162",
+    "title": "Task: _calloc | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19998",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19997",
+    "projectParentId": "2162",
+    "title": "Task: string_nconcat | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19997",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19999",
+    "projectParentId": "2162",
+    "title": "Task: array_range | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19999",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20000",
+    "projectParentId": "2162",
+    "title": "Task: _realloc | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20000",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20001",
+    "projectParentId": "2162",
+    "title": "Task: We must accept finite disappointment, but never lose infinite hope | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20001",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20009",
+    "projectParentId": "2164",
+    "title": "Task: Poppy | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20009",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20010",
+    "projectParentId": "2164",
+    "title": "Task: A dog is the only thing on earth that loves you more than you love yourself | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20010",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20011",
+    "projectParentId": "2164",
+    "title": "Task: A dog will teach you unconditional love. If you can have that in your life, things won't be too bad | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20011",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20012",
+    "projectParentId": "2164",
+    "title": "Task: Outside of a dog, a book is a man's best friend. Inside of a dog it's too dark to read | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20012",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20013",
+    "projectParentId": "2164",
+    "title": "Task: A door is what a dog is perpetually on the wrong side of | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20013",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36316",
+    "projectParentId": "3720",
+    "title": "Task: Vulnerable Code Familiarization (Baseline & Risk Identification) | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36316",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36317",
+    "projectParentId": "3720",
+    "title": "Task: Memory Error Detection with Valgrind (Evidence & Classification) | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36317",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "20014",
+    "projectParentId": "2164",
+    "title": "Task: How many legs does a dog have if you call his tail a leg? Four. Saying that a tail is a leg doesn't make it a leg | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20014",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36318",
+    "projectParentId": "3720",
+    "title": "Task: Unsafe Input & Buffer Overflow Analysis (Exploitability Reasoning + Safer Design Plan) | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36318",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36319",
+    "projectParentId": "3720",
+    "title": "Task: Dangling Pointers & Memory Lifetime Analysis (Ownership, Scope, and Validity) | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36319",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36320",
+    "projectParentId": "3720",
+    "title": "Task: Patching and Hardening (Fixes + Regression Proof) | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36320",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36321",
+    "projectParentId": "3720",
+    "title": "Task: AI-Assisted Commentary (Validate Reasoning, Not Code) | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36321",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36322",
+    "projectParentId": "3720",
+    "title": "Task: Final Integrative Evaluation | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36322",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "20015",
+    "projectParentId": "2165",
+    "title": "Task: What's my name | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20015",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20016",
+    "projectParentId": "2165",
+    "title": "Task: If you spend too much time thinking about a thing, you'll never get it done | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20016",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20018",
+    "projectParentId": "2165",
+    "title": "Task: A goal is not always meant to be reached, it often serves simply as something to aim at | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20018",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20017",
+    "projectParentId": "2165",
+    "title": "Task: To hell with circumstances; I create opportunities | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20017",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20019",
+    "projectParentId": "2165",
+    "title": "Task: Most hackers are young because young people tend to be adaptable. As long as you remain adaptable, you can always be a good hacker | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20019",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20020",
+    "projectParentId": "2166",
+    "title": "Task: Beauty is variable, ugliness is constant | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20020",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20021",
+    "projectParentId": "2166",
+    "title": "Task: To be is to be the value of a variable | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20021",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20022",
+    "projectParentId": "2166",
+    "title": "Task: One woman's constant is another woman's variable | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20022",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36822",
+    "projectParentId": "3765",
+    "title": "Task: AI Memory Visualizer | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36822",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20023",
+    "projectParentId": "2166",
+    "title": "Task: To be is a to be the value of a variable | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20023",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20024",
+    "projectParentId": "2166",
+    "title": "Task: Real programmers can write assembly code in any language | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20024",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36823",
+    "projectParentId": "3765",
+    "title": "Task: Valgrind & AI Memory Tracer | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36823",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36824",
+    "projectParentId": "3765",
+    "title": "Task: AI Assisted Crash Report | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36824",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36825",
+    "projectParentId": "3765",
+    "title": "Task: Peer Review Readiness Check | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36825",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "19983",
+    "projectParentId": "2160",
+    "title": "Task: It ain't what they call you, it's what you answer to | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19983",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19984",
+    "projectParentId": "2160",
+    "title": "Task: Silence is argument carried out by other means | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19984",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19985",
+    "projectParentId": "2160",
+    "title": "Task: The best argument against democracy is a five-minute conversation with the average voter | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19985",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19986",
+    "projectParentId": "2160",
+    "title": "Task: Neither irony nor sarcasm is argument | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19986",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19987",
+    "projectParentId": "2160",
+    "title": "Task: To infinity and beyond | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19987",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19988",
+    "projectParentId": "2160",
+    "title": "Task: Minimal Number of Coins for Change | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19988",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36864",
+    "projectParentId": "3776",
+    "title": "Task: GDB Fundamentals | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36864",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36865",
+    "projectParentId": "3776",
+    "title": "Task: Dynamic Analysis with VS Code | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36865",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20042",
+    "projectParentId": "2168",
+    "title": "Task: Print list | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20042",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20043",
+    "projectParentId": "2168",
+    "title": "Task: List length | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20043",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20044",
+    "projectParentId": "2168",
+    "title": "Task: Add node | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20044",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20045",
+    "projectParentId": "2168",
+    "title": "Task: Add node at the end | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20045",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20047",
+    "projectParentId": "2168",
+    "title": "Task: The Hare and the Tortoise | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20047",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20046",
+    "projectParentId": "2168",
+    "title": "Task: Free list | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20046",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20150",
+    "projectParentId": "2176",
+    "title": "Task: Print list | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20150",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20151",
+    "projectParentId": "2176",
+    "title": "Task: List length | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20151",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20152",
+    "projectParentId": "2176",
+    "title": "Task: Add node | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20152",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20153",
+    "projectParentId": "2176",
+    "title": "Task: Add node at the end | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20153",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20154",
+    "projectParentId": "2176",
+    "title": "Task: Free list | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20154",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20155",
+    "projectParentId": "2176",
+    "title": "Task: Get node at index | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20155",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20156",
+    "projectParentId": "2176",
+    "title": "Task: Sum list | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20156",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20157",
+    "projectParentId": "2176",
+    "title": "Task: Insert at index | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20157",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20158",
+    "projectParentId": "2176",
+    "title": "Task: Delete at index | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20158",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20159",
+    "projectParentId": "2176",
+    "title": "Task: Crackme4 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20159",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20161",
+    "projectParentId": "2176",
+    "title": "Task: Palindromes | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20161",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20162",
+    "projectParentId": "2176",
+    "title": "Task: crackme5 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20162",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20225",
+    "projectParentId": "2181",
+    "title": "Task: >>> ht = {} | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20225",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20226",
+    "projectParentId": "2181",
+    "title": "Task: djb2 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20226",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20227",
+    "projectParentId": "2181",
+    "title": "Task: key -> index | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20227",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20228",
+    "projectParentId": "2181",
+    "title": "Task: >>> ht['betty'] = 'cool' | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20228",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20229",
+    "projectParentId": "2181",
+    "title": "Task: >>> ht['betty'] | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20229",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20230",
+    "projectParentId": "2181",
+    "title": "Task: >>> print(ht) | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20230",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20232",
+    "projectParentId": "2181",
+    "title": "Task: >>> del ht | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20232",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20231",
+    "projectParentId": "2181",
+    "title": "Task: $ht['Betty'] = 'Cool' | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20231",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36873",
+    "projectParentId": "3777",
+    "title": "Task: Final Regression Suite | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36873",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36867",
+    "projectParentId": "3777",
+    "title": "Task: Codebase Familiarization (Analysis Only) | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36867",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36868",
+    "projectParentId": "3777",
+    "title": "Task: Fix Ownership of Session Fields | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36868",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36869",
+    "projectParentId": "3777",
+    "title": "Task: Safe Updates of Session Data | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36869",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36870",
+    "projectParentId": "3777",
+    "title": "Task: Harden Store Insertion and Failure Handling | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36870",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36871",
+    "projectParentId": "3777",
+    "title": "Task: Safe Deletion and Lifetime Handling | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36871",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36872",
+    "projectParentId": "3777",
+    "title": "Task: Full Cleanup and Lifecycle Hardening | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36872",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37231",
+    "projectParentId": "3808",
+    "title": "Task: Observing Your Current Use of Digital Tools | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37231",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37232",
+    "projectParentId": "3808",
+    "title": "Task: Capabilities and Limitations of AI Tools | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37232",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37233",
+    "projectParentId": "3808",
+    "title": "Task: Assistance Versus Replacement of Thinking | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37233",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37234",
+    "projectParentId": "3808",
+    "title": "Task: Defining Personal Boundaries | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37234",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37235",
+    "projectParentId": "3808",
+    "title": "Task: Transparency and Disclosure | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37235",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37236",
+    "projectParentId": "3808",
+    "title": "Task: Concept Validation Quiz | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37236",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "20295",
+    "projectParentId": "2189",
+    "title": "Task: New node | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20295",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20296",
+    "projectParentId": "2189",
+    "title": "Task: Insert left | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20296",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20297",
+    "projectParentId": "2189",
+    "title": "Task: Insert right | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20297",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20298",
+    "projectParentId": "2189",
+    "title": "Task: Delete | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20298",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20299",
+    "projectParentId": "2189",
+    "title": "Task: Is leaf | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20299",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20300",
+    "projectParentId": "2189",
+    "title": "Task: Is root | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20300",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20301",
+    "projectParentId": "2189",
+    "title": "Task: Pre-order traversal | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20301",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20302",
+    "projectParentId": "2189",
+    "title": "Task: In-order traversal | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20302",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20303",
+    "projectParentId": "2189",
+    "title": "Task: Post-order traversal | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20303",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20304",
+    "projectParentId": "2189",
+    "title": "Task: Height | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20304",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20305",
+    "projectParentId": "2189",
+    "title": "Task: Depth | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20305",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20306",
+    "projectParentId": "2189",
+    "title": "Task: Size | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20306",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20307",
+    "projectParentId": "2189",
+    "title": "Task: Leaves | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20307",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20308",
+    "projectParentId": "2189",
+    "title": "Task: Nodes | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20308",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20309",
+    "projectParentId": "2189",
+    "title": "Task: Balance factor | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20309",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20310",
+    "projectParentId": "2189",
+    "title": "Task: Is full | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20310",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20311",
+    "projectParentId": "2189",
+    "title": "Task: Is perfect | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20311",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20334",
+    "projectParentId": "2189",
+    "title": "Task: Sibling | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20334",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20335",
+    "projectParentId": "2189",
+    "title": "Task: Uncle | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20335",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20312",
+    "projectParentId": "2189",
+    "title": "Task: Lowest common ancestor | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20312",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20324",
+    "projectParentId": "2189",
+    "title": "Task: Level-order traversal | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20324",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20325",
+    "projectParentId": "2189",
+    "title": "Task: Is complete | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20325",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20318",
+    "projectParentId": "2189",
+    "title": "Task: Rotate left | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20318",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20319",
+    "projectParentId": "2189",
+    "title": "Task: Rotate right | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20319",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20330",
+    "projectParentId": "2189",
+    "title": "Task: Is BST | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20330",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20313",
+    "projectParentId": "2189",
+    "title": "Task: BST - Insert | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20313",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20314",
+    "projectParentId": "2189",
+    "title": "Task: BST - Array to BST | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20314",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20315",
+    "projectParentId": "2189",
+    "title": "Task: BST - Search | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20315",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "26994",
+    "projectParentId": "2189",
+    "title": "Task: BST - Search | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/26994",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20316",
+    "projectParentId": "2189",
+    "title": "Task: BST - Remove | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20316",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20317",
+    "projectParentId": "2189",
+    "title": "Task: Big O #BST | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20317",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20331",
+    "projectParentId": "2189",
+    "title": "Task: Is AVL | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20331",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20320",
+    "projectParentId": "2189",
+    "title": "Task: AVL - Insert | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20320",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20321",
+    "projectParentId": "2189",
+    "title": "Task: AVL - Array to AVL | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20321",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20322",
+    "projectParentId": "2189",
+    "title": "Task: AVL - Remove | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20322",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20333",
+    "projectParentId": "2189",
+    "title": "Task: AVL - From sorted array | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20333",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20323",
+    "projectParentId": "2189",
+    "title": "Task: Big O #AVL Tree | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20323",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20332",
+    "projectParentId": "2189",
+    "title": "Task: Is Binary heap | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20332",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20326",
+    "projectParentId": "2189",
+    "title": "Task: Heap - Insert | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20326",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20327",
+    "projectParentId": "2189",
+    "title": "Task: Heap - Array to Binary Heap | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20327",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20328",
+    "projectParentId": "2189",
+    "title": "Task: Heap - Extract | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20328",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20336",
+    "projectParentId": "2189",
+    "title": "Task: Heap - Sort | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20336",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20329",
+    "projectParentId": "2189",
+    "title": "Task: Big O #Binary Heap | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20329",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "27009",
+    "projectParentId": "2189",
+    "title": "Task: Big O #Binary Heap | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/27009",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "37269",
+    "projectParentId": "3810",
+    "title": "Task: Observing Differences Between Models | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37269",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37270",
+    "projectParentId": "3810",
+    "title": "Task: Comparing Models on a Software-Oriented Task | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37270",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37271",
+    "projectParentId": "3810",
+    "title": "Task: Observing Failure Modes and Hallucinations | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37271",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37272",
+    "projectParentId": "3810",
+    "title": "Task: Running a Local LLM with Ollama | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37272",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37273",
+    "projectParentId": "3810",
+    "title": "Task: Comparing Local and Remote Models | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37273",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37274",
+    "projectParentId": "3810",
+    "title": "Task: Choosing the Right Model for the Job | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37274",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37275",
+    "projectParentId": "3810",
+    "title": "Task: Concept Validation Quiz | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37275",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "37302",
+    "projectParentId": "3823",
+    "title": "Task: I'm not going anywhere. You can print that wherever you want to. I'm here and I'm a Spur for life | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37302",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "37303",
+    "projectParentId": "3823",
+    "title": "Task: Education is when you read the fine print. Experience is what you get if you don't | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37303",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "37304",
+    "projectParentId": "3823",
+    "title": "Task: With a face like mine, I do better in print | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37304",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "37305",
+    "projectParentId": "3823",
+    "title": "Task: What one has not experienced, one will never understand in print | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/37305",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36157",
+    "projectParentId": "3704",
+    "title": "Task: Setup + Skeleton Program | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36157",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36158",
+    "projectParentId": "3704",
+    "title": "Task: Menu Loop + Choice Validation | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36158",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36159",
+    "projectParentId": "3704",
+    "title": "Task: Addition | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36159",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36160",
+    "projectParentId": "3704",
+    "title": "Task: Subtraction | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36160",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36161",
+    "projectParentId": "3704",
+    "title": "Task: Multiplication | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36161",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36162",
+    "projectParentId": "3704",
+    "title": "Task: Division | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36162",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36163",
+    "projectParentId": "3704",
+    "title": "Task: Invalid Input Recovery | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36163",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "36383",
+    "projectParentId": "3724",
+    "title": "Task: Codebase Confirmation and Global Understanding | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36383",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36384",
+    "projectParentId": "3724",
+    "title": "Task: Focus Area Selection | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36384",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36385",
+    "projectParentId": "3724",
+    "title": "Task: AI-Assisted Code Review | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36385",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36386",
+    "projectParentId": "3724",
+    "title": "Task: Analysis and Critique of AI Feedback | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36386",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36387",
+    "projectParentId": "3724",
+    "title": "Task: Reflective Technical Blog Post | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36387",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "36388",
+    "projectParentId": "3724",
+    "title": "Task: Mentor Evaluation (Individual Analysis, Shared Codebase) | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/36388",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "19972",
+    "projectParentId": "2158",
+    "title": "Task: Why is it so important to dream? Because, in my dreams we are together | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19972",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19971",
+    "projectParentId": "2158",
+    "title": "Task: She locked away a secret, deep inside herself, something she once knew to be true... but chose to forget | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19971",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19973",
+    "projectParentId": "2158",
+    "title": "Task: Dreams feel real while we're in them. It's only when we wake up that we realize something was actually strange | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19973",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19974",
+    "projectParentId": "2158",
+    "title": "Task: You mustn't be afraid to dream a little bigger, darling | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19974",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19975",
+    "projectParentId": "2158",
+    "title": "Task: Once an idea has taken hold of the brain it's almost impossible to eradicate | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19975",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19976",
+    "projectParentId": "2158",
+    "title": "Task: Your subconscious is looking for the dreamer | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19976",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19978",
+    "projectParentId": "2158",
+    "title": "Task: They say we only use a fraction of our brain's true potential. Now that's when we're awake. When we're asleep, we can do almost anything | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19978",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19977",
+    "projectParentId": "2158",
+    "title": "Task: Inception. Is it possible? | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19977",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "19979",
+    "projectParentId": "2158",
+    "title": "Task: Inception. Now, before you bother telling me it's impossible... | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/19979",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20110",
+    "projectParentId": "2173",
+    "title": "Task: Tread lightly, she is near | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20110",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20111",
+    "projectParentId": "2173",
+    "title": "Task: Under the snow | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20111",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20112",
+    "projectParentId": "2173",
+    "title": "Task: Speak gently, she can hear | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20112",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20114",
+    "projectParentId": "2173",
+    "title": "Task: elf | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20114",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20113",
+    "projectParentId": "2173",
+    "title": "Task: cp | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20113",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20115",
+    "projectParentId": "2174",
+    "title": "Task: Betty would be proud | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20115",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20116",
+    "projectParentId": "2174",
+    "title": "Task: Simple shell 0.1 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20116",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20118",
+    "projectParentId": "2174",
+    "title": "Task: Simple shell 0.2 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20118",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20120",
+    "projectParentId": "2174",
+    "title": "Task: Simple shell 0.3 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20120",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20121",
+    "projectParentId": "2174",
+    "title": "Task: Simple shell 0.4 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20121",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20124",
+    "projectParentId": "2174",
+    "title": "Task: Simple shell 1.0 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20124",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20117",
+    "projectParentId": "2174",
+    "title": "Task: Simple shell 0.1.1 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20117",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20119",
+    "projectParentId": "2174",
+    "title": "Task: Simple shell 0.2.1 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20119",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20122",
+    "projectParentId": "2174",
+    "title": "Task: Simple shell 0.4.1 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20122",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20125",
+    "projectParentId": "2174",
+    "title": "Task: setenv, unsetenv | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20125",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20126",
+    "projectParentId": "2174",
+    "title": "Task: cd | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20126",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20127",
+    "projectParentId": "2174",
+    "title": "Task: ; | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20127",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20128",
+    "projectParentId": "2174",
+    "title": "Task: && and || | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20128",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20129",
+    "projectParentId": "2174",
+    "title": "Task: alias | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20129",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20130",
+    "projectParentId": "2174",
+    "title": "Task: Variables | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20130",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20131",
+    "projectParentId": "2174",
+    "title": "Task: Comments | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20131",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20137",
+    "projectParentId": "2174",
+    "title": "Task: README, man, AUTHORS | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20137",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "20134",
+    "projectParentId": "2174",
+    "title": "Task: File as input | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20134",
+    "recoveryStatus": "html_available",
+    "htmlAvailable": true
+  },
+  {
+    "id": "20135",
+    "projectParentId": "2174",
+    "title": "Task: What happens when you type `ls -l *.c` in the shell | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20135",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "20136",
+    "projectParentId": "2174",
+    "title": "Task: Test suite | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20136",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "20123",
+    "projectParentId": "2174",
+    "title": "Task: Simple shell 0.4.2 | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20123",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "20132",
+    "projectParentId": "2174",
+    "title": "Task: help | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20132",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  },
+  {
+    "id": "20133",
+    "projectParentId": "2174",
+    "title": "Task: history | Holberton Toulouse, France Intranet",
+    "url": "https://intranet.hbtn.io/tasks/20133",
+    "recoveryStatus": "metadata_only",
+    "htmlAvailable": false
+  }
+]

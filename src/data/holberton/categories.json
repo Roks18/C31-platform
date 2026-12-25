@@ -1,0 +1,22 @@
+[
+  {
+    "order": 1,
+    "name": "Holberton Tools"
+  },
+  {
+    "order": 2,
+    "name": "S.E.I.P. - Trimester 1"
+  },
+  {
+    "order": 3,
+    "name": "S.E.I.P. - AI introduction"
+  },
+  {
+    "order": 4,
+    "name": "S.E.I.P. - Integration Projects"
+  },
+  {
+    "order": 5,
+    "name": "S.E.I.P. - Advanced Topics"
+  }
+]

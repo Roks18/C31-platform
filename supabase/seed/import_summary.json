@@ -1,0 +1,14 @@
+{
+    "date_generation":  "2026-12-23 15:55:08",
+    "statut":  "PREPARATION LOCALE - NON IMPORTEE",
+    "categories":  5,
+    "projets_total":  57,
+    "projets_valides":  55,
+    "projets_indisponibles":  2,
+    "taches_total":  502,
+    "taches_avec_html":  331,
+    "taches_metadonnees_seulement":  171,
+    "ressources_total":  1386,
+    "categories_projets_non_attribuees":  true,
+    "associations_ressources_non_inventees":  true
+}

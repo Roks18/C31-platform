@@ -30,3 +30,167 @@ select {
 button {
   cursor: pointer;
 }
+
+/* C31 - Affichage des leçons Markdown */
+.lesson-content {
+  color: #1e293b;
+  font-size: 1rem;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+.dark .lesson-content {
+  color: #e2e8f0;
+}
+
+.lesson-content h1,
+.lesson-content h2,
+.lesson-content h3,
+.lesson-content h4 {
+  color: #0f172a;
+  font-weight: 750;
+  line-height: 1.3;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.dark .lesson-content h1,
+.dark .lesson-content h2,
+.dark .lesson-content h3,
+.dark .lesson-content h4 {
+  color: #f8fafc;
+}
+
+.lesson-content p,
+.lesson-content li,
+.lesson-content td,
+.lesson-content th {
+  color: inherit;
+  line-height: 1.85;
+}
+
+.lesson-content p {
+  margin: 1rem 0;
+}
+
+.lesson-content ul,
+.lesson-content ol {
+  margin: 1rem 0;
+  padding-left: 1.75rem;
+}
+
+.lesson-content ul {
+  list-style: disc;
+}
+
+.lesson-content ol {
+  list-style: decimal;
+}
+
+.lesson-content li {
+  margin: 0.4rem 0;
+  padding-left: 0.25rem;
+}
+
+.lesson-content strong {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.dark .lesson-content strong {
+  color: #fff;
+}
+
+.lesson-content a {
+  color: #1d4ed8;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dark .lesson-content a {
+  color: #93c5fd;
+}
+
+.lesson-content pre {
+  overflow-x: auto;
+  margin: 1.25rem 0;
+  padding: 1.25rem;
+  border: 1px solid #334155;
+  border-radius: 0.75rem;
+  background: #0f172a;
+  color: #f8fafc;
+  line-height: 1.7;
+}
+
+.lesson-content pre code {
+  color: inherit;
+  background: transparent;
+  white-space: pre;
+}
+
+.lesson-content :not(pre) > code {
+  border-radius: 0.35rem;
+  background: #e2e8f0;
+  color: #1e293b;
+  padding: 0.15rem 0.4rem;
+  font-size: 0.9em;
+}
+
+.dark .lesson-content :not(pre) > code {
+  background: #334155;
+  color: #f8fafc;
+}
+
+.lesson-content table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+.lesson-content th,
+.lesson-content td {
+  border: 1px solid #cbd5e1;
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+.lesson-content th {
+  background: #e2e8f0;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.dark .lesson-content th,
+.dark .lesson-content td {
+  border-color: #475569;
+}
+
+.dark .lesson-content th {
+  background: #334155;
+  color: #f8fafc;
+}
+
+.lesson-content blockquote {
+  margin: 1.25rem 0;
+  border-left: 4px solid #3b82f6;
+  padding: 0.75rem 1rem;
+  background: #eff6ff;
+  color: #1e3a8a;
+}
+
+.dark .lesson-content blockquote {
+  background: #172554;
+  color: #dbeafe;
+}
+
+@media (max-width: 640px) {
+  .lesson-content {
+    font-size: 0.95rem;
+  }
+
+  .lesson-content pre {
+    padding: 0.85rem;
+  }
+}

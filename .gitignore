@@ -25,3 +25,11 @@ dist-ssr
 
 .env
 .env.local
+
+*.bak*
+*.backup*
+*.txt
+SAUVEGARDE_*/
+_AUDIT_*/
+backups/
+supabase/.temp/

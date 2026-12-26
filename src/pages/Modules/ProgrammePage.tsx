@@ -12,7 +12,8 @@ type Category = {
 type Project = {
   id: string
   holberton_id: number
-  title_original: string
+  category_id: string | null
+title_original: string
   source_url: string | null
   recovery_status: string
 }
@@ -60,7 +61,7 @@ function ProgrammePage() {
           .order('source_order'),
         supabase
           .from('projects')
-          .select('id, holberton_id, title_original, source_url, recovery_status')
+          .select('id, holberton_id, category_id, title_original, source_url, recovery_status')
           .order('holberton_id'),
         supabase
           .from('tasks')
@@ -321,7 +322,7 @@ function ProgrammePage() {
                       </div>
 
                       <p className="mt-5 text-xs font-semibold uppercase tracking-wider text-slate-400">
-                        Projet Holberton #{project.holberton_id}
+                        Projet Holberton #{project.holberton_id} · {categories.find(category => category.id === project.category_id)?.name_original ?? 'Catégorie non attribuée'}
                       </p>
 
                       <h3 className="mt-2 font-bold leading-6 text-slate-900">
@@ -349,3 +350,5 @@ function ProgrammePage() {
 }
 
 export default ProgrammePage
+
+

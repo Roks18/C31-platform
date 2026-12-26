@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ArrowLeft, Save, Trash2, RefreshCw } from 'lucide-react'
 import { supabase } from '../../lib/supabase'
@@ -18,6 +18,32 @@ type ContentConfig = {
   primary: string
   fields: Field[]
   hasStatus: boolean
+}
+
+type ContentRow = {
+  id: string
+  status?: string
+  created_at?: string
+  description?: string
+} & Record<string, unknown>
+
+type Contribution = {
+  id: string
+  status: string
+  title?: string | null
+  contribution_type?: string | null
+  content?: string | null
+  user_id?: string | null
+  created_at?: string | null
+}
+
+type Review = {
+  id: string
+  contribution_id: string
+  reviewer_id: string
+  decision: string
+  comment?: string | null
+  created_at?: string | null
 }
 
 const configs: Record<string, ContentConfig> = {
@@ -75,131 +101,16 @@ const configs: Record<string, ContentConfig> = {
   },
 }
 
+function emptyForm(config: ContentConfig): Record<string, string> {
+  return Object.fromEntries(config.fields.map(field => [field.name, '']))
+}
+
 function AdminContentPage() {
   const { section } = useParams()
   const { user, loading: authLoading, isAdmin } = useAuth()
   const config = section ? configs[section] : undefined
 
-  const [items, setItems] = useState<Record<string, any>[]>([])
-  const [form, setForm] = useState<Record<string, string>>({})
-  const [editingId, setEditingId] = useState<string | null>(null)
-  const [loading, setLoading] = useState(true)
-  const [saving, setSaving] = useState(false)
-  const [message, setMessage] = useState('')
-  const [error, setError] = useState('')
-
-  function emptyForm() {
-    return Object.fromEntries((config?.fields || []).map(field => [field.name, '']))
-  }
-
-  async function loadItems() {
-    if (!supabase || !config) return
-    setLoading(true)
-    setError('')
-
-    const { data, error: queryError } = await (supabase as any)
-      .from(config.table)
-      .select('*')
-
-    if (queryError) setError(queryError.message)
-    else setItems((data || []).sort((a: any, b: any) =>
-      String(b.created_at || '').localeCompare(String(a.created_at || '')),
-    ))
-
-    setLoading(false)
-  }
-
-  useEffect(() => {
-    if (isAdmin && config) {
-      setForm(emptyForm())
-      loadItems()
-    } else {
-      setLoading(false)
-    }
-  }, [section, isAdmin])
-
-  function editItem(item: Record<string, any>) {
-    if (!config) return
-    setEditingId(String(item.id))
-    setForm(Object.fromEntries(
-      config.fields.map(field => [field.name, String(item[field.name] ?? '')]),
-    ))
-    setMessage('')
-    setError('')
-  }
-
-  async function saveItem(event: React.FormEvent<HTMLFormElement>) {
-    event.preventDefault()
-    if (!supabase || !config || !user) return
-
-    setSaving(true)
-    setMessage('')
-    setError('')
-
-    const values: Record<string, any> = { ...form }
-    for (const field of config.fields) {
-      if (field.type === 'number') {
-        values[field.name] = form[field.name] ? Number(form[field.name]) : null
-      }
-    }
-
-    if (!editingId) {
-      values.status = 'draft'
-      values.created_by = user.id
-    }
-
-    const result = editingId
-      ? await (supabase as any).from(config.table).update(values).eq('id', editingId)
-      : await (supabase as any).from(config.table).insert(values)
-
-    if (result.error) {
-      setError(result.error.message)
-    } else {
-      setMessage(editingId ? 'Contenu modifié.' : 'Contenu créé en brouillon.')
-      setEditingId(null)
-      setForm(emptyForm())
-      await loadItems()
-    }
-
-    setSaving(false)
-  }
-
-  async function changeStatus(item: Record<string, any>, status: string) {
-    if (!supabase || !config) return
-    const { error: updateError } = await (supabase as any)
-      .from(config.table)
-      .update({ status })
-      .eq('id', item.id)
-
-    if (updateError) setError(updateError.message)
-    else {
-      setMessage(`Statut modifié : ${status}.`)
-      await loadItems()
-    }
-  }
-
-  async function deleteItem(item: Record<string, any>) {
-    if (!supabase || !config) return
-    const label = String(item[config.primary] || 'ce contenu')
-    if (!window.confirm(`Supprimer définitivement « ${label} » ?`)) return
-
-    const { error: deleteError } = await (supabase as any)
-      .from(config.table)
-      .delete()
-      .eq('id', item.id)
-
-    if (deleteError) setError(deleteError.message)
-    else {
-      setMessage('Contenu supprimé.')
-      if (editingId === item.id) {
-        setEditingId(null)
-        setForm(emptyForm())
-      }
-      await loadItems()
-    }
-  }
-
-  if (authLoading || loading) {
+  if (authLoading) {
     return <main className="mx-auto max-w-7xl px-5 py-12">Chargement...</main>
   }
 
@@ -215,6 +126,137 @@ function AdminContentPage() {
     return <main className="mx-auto max-w-7xl px-5 py-12">Gestionnaire inconnu. <Link to="/administration">Retour</Link></main>
   }
 
+  return <ContentManager key={section} config={config} userId={user.id} />
+}
+
+function ContentManager({ config, userId }: { config: ContentConfig; userId: string }) {
+  const [items, setItems] = useState<ContentRow[]>([])
+  const [form, setForm] = useState<Record<string, string>>(() => emptyForm(config))
+  const [editingId, setEditingId] = useState<string | null>(null)
+  const [loading, setLoading] = useState(() => Boolean(supabase))
+  const [saving, setSaving] = useState(false)
+  const [message, setMessage] = useState('')
+  const [error, setError] = useState('')
+  const [version, setVersion] = useState(0)
+
+  useEffect(() => {
+    if (!supabase) return
+
+    let cancelled = false
+
+    supabase
+      .from(config.table)
+      .select('*')
+      .then(({ data, error: queryError }) => {
+        if (cancelled) return
+
+        if (queryError) setError(queryError.message)
+        else setItems(((data || []) as ContentRow[]).sort((a, b) =>
+          String(b.created_at || '').localeCompare(String(a.created_at || '')),
+        ))
+
+        setLoading(false)
+      })
+
+    return () => {
+      cancelled = true
+    }
+  }, [config, version])
+
+  function reload() {
+    setVersion(current => current + 1)
+  }
+
+  function refresh() {
+    setLoading(Boolean(supabase))
+    setError('')
+    reload()
+  }
+
+  function editItem(item: ContentRow) {
+    setEditingId(String(item.id))
+    setForm(Object.fromEntries(
+      config.fields.map(field => [field.name, String(item[field.name] ?? '')]),
+    ))
+    setMessage('')
+    setError('')
+  }
+
+  async function saveItem(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault()
+    if (!supabase) return
+
+    setSaving(true)
+    setMessage('')
+    setError('')
+
+    const values: Record<string, unknown> = { ...form }
+    for (const field of config.fields) {
+      if (field.type === 'number') {
+        values[field.name] = form[field.name] ? Number(form[field.name]) : null
+      }
+    }
+
+    if (!editingId) {
+      values.status = 'draft'
+      if (config.table === 'library_items' || config.table === 'guides') values.created_by = userId
+    }
+
+    const result = editingId
+      ? await supabase.from(config.table).update(values).eq('id', editingId)
+      : await supabase.from(config.table).insert(values)
+
+    if (result.error) {
+      setError(result.error.message)
+    } else {
+      setMessage(editingId ? 'Contenu modifié.' : 'Contenu créé en brouillon.')
+      setEditingId(null)
+      setForm(emptyForm(config))
+      reload()
+    }
+
+    setSaving(false)
+  }
+
+  async function changeStatus(item: ContentRow, status: string) {
+    if (!supabase) return
+    const { error: updateError } = await supabase
+      .from(config.table)
+      .update({ status })
+      .eq('id', item.id)
+
+    if (updateError) setError(updateError.message)
+    else {
+      setMessage(`Statut modifié : ${status}.`)
+      reload()
+    }
+  }
+
+  async function deleteItem(item: ContentRow) {
+    if (!supabase) return
+    const label = String(item[config.primary] || 'ce contenu')
+    if (!window.confirm(`Supprimer définitivement « ${label} » ?`)) return
+
+    const { error: deleteError } = await supabase
+      .from(config.table)
+      .delete()
+      .eq('id', item.id)
+
+    if (deleteError) setError(deleteError.message)
+    else {
+      setMessage('Contenu supprimé.')
+      if (editingId === item.id) {
+        setEditingId(null)
+        setForm(emptyForm(config))
+      }
+      reload()
+    }
+  }
+
+  if (loading) {
+    return <main className="mx-auto max-w-7xl px-5 py-12">Chargement...</main>
+  }
+
   return (
     <main className="mx-auto max-w-7xl px-5 py-10">
       <Link to="/administration" className="inline-flex items-center gap-2 text-sm font-semibold text-indigo-600">
@@ -226,7 +268,7 @@ function AdminContentPage() {
           <h1 className="text-3xl font-bold">{config.title}</h1>
           <p className="mt-2 text-sm text-slate-600">{items.length} contenu(s) enregistré(s).</p>
         </div>
-        <button onClick={loadItems} className="inline-flex items-center gap-2 rounded-xl border px-4 py-3 text-sm font-semibold">
+        <button onClick={refresh} className="inline-flex items-center gap-2 rounded-xl border px-4 py-3 text-sm font-semibold">
           <RefreshCw size={16} /> Actualiser
         </button>
       </header>
@@ -266,7 +308,7 @@ function AdminContentPage() {
                 <Save size={16} /> {saving ? 'Enregistrement...' : editingId ? 'Enregistrer' : 'Créer en brouillon'}
               </button>
               {editingId && (
-                <button type="button" onClick={() => { setEditingId(null); setForm(emptyForm()) }} className="rounded-xl border px-5 py-3 text-sm">
+                <button type="button" onClick={() => { setEditingId(null); setForm(emptyForm(config)) }} className="rounded-xl border px-5 py-3 text-sm">
                   Annuler
                 </button>
               )}
@@ -312,72 +354,218 @@ function AdminContentPage() {
 }
 
 function ContributionModeration() {
-  const [items, setItems] = useState<Record<string, any>[]>([])
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState('')
+  const { user } = useAuth()
+  const [items, setItems] = useState<Contribution[]>([])
+  const [reviews, setReviews] = useState<Review[]>([])
+  const [comments, setComments] = useState<Record<string, string>>({})
+  const [busyId, setBusyId] = useState('')
+  const [loading, setLoading] = useState(() => Boolean(supabase))
+  const [error, setError] = useState(() => supabase ? '' : 'Supabase n’est pas configuré.')
   const [message, setMessage] = useState('')
 
-  async function load() {
-    if (!supabase) return
-    setLoading(true)
-    const { data, error: queryError } = await supabase
-      .from('contributions')
-      .select('*')
-      .order('created_at', { ascending: false })
+  const [version, setVersion] = useState(0)
 
-    if (queryError) setError(queryError.message)
-    else setItems((data || []) as Record<string, any>[])
-    setLoading(false)
+  useEffect(() => {
+    if (!supabase) return
+
+    let cancelled = false
+
+    Promise.all([
+      supabase.from('contributions').select('*').order('created_at', { ascending: false }),
+      supabase.from('contribution_reviews').select('*').order('created_at', { ascending: false }),
+    ]).then(([contributionsResult, reviewsResult]) => {
+      if (cancelled) return
+
+      if (contributionsResult.error) {
+        setError(contributionsResult.error.message)
+      } else {
+        setItems((contributionsResult.data || []) as Contribution[])
+      }
+
+      if (reviewsResult.error) {
+        setError(previous => previous || `Historique indisponible : ${reviewsResult.error.message}`)
+      } else {
+        setReviews((reviewsResult.data || []) as Review[])
+      }
+
+      setLoading(false)
+    })
+
+    return () => {
+      cancelled = true
+    }
+  }, [version])
+
+  function reload() {
+    setVersion(current => current + 1)
   }
 
-  useEffect(() => { load() }, [])
+  async function decide(item: Contribution, status: 'approved' | 'rejected') {
+    if (!supabase || !user || busyId) return
 
-  async function decide(item: Record<string, any>, status: 'approved' | 'rejected') {
-    if (!supabase) return
-    const { error: updateError } = await supabase
+    setError('')
+    setMessage('')
+    setBusyId(item.id)
+
+    const comment = (comments[item.id] || '').trim()
+
+    const { data: review, error: reviewError } = await supabase
+      .from('contribution_reviews')
+      .insert({
+        contribution_id: item.id,
+        reviewer_id: user.id,
+        decision: status,
+        comment: comment || null
+      })
+      .select('id')
+      .single()
+
+    if (reviewError || !review) {
+      setError(reviewError?.message || 'Impossible d’enregistrer la décision.')
+      setBusyId('')
+      return
+    }
+
+    const { data: updated, error: updateError } = await supabase
       .from('contributions')
       .update({ status })
       .eq('id', item.id)
+      .eq('status', 'pending')
+      .select('id')
+      .maybeSingle()
 
-    if (updateError) setError(updateError.message)
-    else {
-      setMessage(status === 'approved' ? 'Contribution approuvée.' : 'Contribution refusée.')
-      await load()
+    if (updateError || !updated) {
+      const { error: rollbackError } = await supabase
+        .from('contribution_reviews')
+        .delete()
+        .eq('id', review.id)
+
+      setError(
+        updateError?.message ||
+        (rollbackError
+          ? 'La contribution a changé de statut. L’annulation de la décision a échoué.'
+          : 'Cette contribution a déjà été modérée.')
+      )
+      setBusyId('')
+      reload()
+      return
     }
+
+    setMessage(status === 'approved'
+      ? 'Contribution approuvée et décision enregistrée.'
+      : 'Contribution refusée et décision enregistrée.')
+
+    setComments(previous => ({ ...previous, [item.id]: '' }))
+    setBusyId('')
+    reload()
   }
 
-  if (loading) return <main className="mx-auto max-w-7xl px-5 py-12">Chargement des contributions...</main>
+  if (loading) {
+    return <main className="mx-auto max-w-7xl px-5 py-12">Chargement des contributions...</main>
+  }
 
   return (
     <main className="mx-auto max-w-7xl px-5 py-10">
       <Link to="/administration" className="inline-flex items-center gap-2 text-sm font-semibold text-indigo-600">
         <ArrowLeft size={16} /> Centre d'administration
       </Link>
+
       <h1 className="mb-2 mt-5 text-3xl font-bold">Modération des contributions</h1>
-      <p className="mb-6 text-sm text-slate-600">{items.filter(item => item.status === 'pending').length} contribution(s) en attente.</p>
+      <p className="mb-6 text-sm text-slate-600">
+        {items.filter(item => item.status === 'pending').length} contribution(s) en attente.
+      </p>
+
       {message && <p role="status" className="mb-4 rounded-xl bg-green-50 p-3 text-sm text-green-700">{message}</p>}
       {error && <p role="alert" className="mb-4 rounded-xl bg-red-50 p-3 text-sm text-red-700">{error}</p>}
-      {items.length === 0 && <p className="rounded-xl border bg-white p-6 text-sm text-slate-500">Aucune contribution enregistrée.</p>}
+
+      {items.length === 0 && (
+        <p className="rounded-xl border bg-white p-6 text-sm text-slate-500">
+          Aucune contribution enregistrée.
+        </p>
+      )}
+
       <div className="space-y-4">
-        {items.map(item => (
-          <article key={item.id} className="rounded-2xl border bg-white p-5">
-            <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
-              <span className="font-semibold">Contribution #{String(item.id).slice(0, 8)}</span>
-              <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold">{item.status}</span>
-            </div>
-            <pre className="max-h-64 overflow-auto whitespace-pre-wrap break-words rounded-xl bg-slate-50 p-4 text-xs">{JSON.stringify(item, null, 2)}</pre>
-            {item.status === 'pending' && (
-              <div className="mt-4 flex flex-wrap gap-3">
-                <button onClick={() => decide(item, 'approved')} className="rounded-xl bg-green-700 px-4 py-2 text-sm font-semibold text-white">Approuver</button>
-                <button onClick={() => decide(item, 'rejected')} className="rounded-xl border border-red-200 px-4 py-2 text-sm font-semibold text-red-700">Refuser</button>
+        {items.map(item => {
+          const itemReviews = reviews.filter(review => review.contribution_id === item.id)
+
+          return (
+            <article key={item.id} className="rounded-2xl border bg-white p-5">
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+                <span className="font-semibold">{item.title || `Contribution #${String(item.id).slice(0, 8)}`}</span>
+                <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold">{item.status}</span>
               </div>
-            )}
-          </article>
-        ))}
+
+              {item.contribution_type && (
+                <p className="mb-2 text-xs font-semibold uppercase text-slate-500">{item.contribution_type}</p>
+              )}
+
+              {item.content && (
+                <div className="whitespace-pre-wrap break-words rounded-xl bg-slate-50 p-4 text-sm">
+                  {item.content}
+                </div>
+              )}
+
+              <p className="mt-3 text-xs text-slate-500">
+                Auteur : {item.user_id || 'Non renseigné'}
+                {item.created_at ? ` · ${new Date(item.created_at).toLocaleString('fr-FR')}` : ''}
+              </p>
+
+              {itemReviews.length > 0 && (
+                <div className="mt-4 border-t pt-4">
+                  <h2 className="mb-2 text-sm font-semibold">Historique des décisions</h2>
+                  <div className="space-y-2">
+                    {itemReviews.map(review => (
+                      <div key={review.id} className="rounded-lg bg-slate-50 p-3 text-sm">
+                        <p className="font-medium">
+                          {review.decision === 'approved' ? 'Approuvée' : 'Refusée'}
+                          {' · '} {review.reviewer_id}
+                        </p>
+                        {review.comment && <p className="mt-1 whitespace-pre-wrap">{review.comment}</p>}
+                        {review.created_at && (
+                          <p className="mt-1 text-xs text-slate-500">
+                            {new Date(review.created_at).toLocaleString('fr-FR')}
+                          </p>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {item.status === 'pending' && (
+                <div className="mt-4 space-y-3">
+                  <textarea
+                    value={comments[item.id] || ''}
+                    onChange={event => setComments(previous => ({ ...previous, [item.id]: event.target.value }))}
+                    maxLength={2000}
+                    rows={3}
+                    placeholder="Commentaire facultatif pour l’étudiant..."
+                    className="w-full rounded-xl border border-slate-200 p-3 text-sm"
+                  />
+
+                  <div className="flex flex-wrap gap-3">
+                    <button
+                      disabled={busyId !== ''}
+                      onClick={() => void decide(item, 'approved')}
+                      className="rounded-xl bg-green-700 px-4 py-2 text-sm font-semibold text-white disabled:opacity-50"
+                    >
+                      {busyId === item.id ? 'Enregistrement...' : 'Approuver'}
+                    </button>
+                    <button
+                      disabled={busyId !== ''}
+                      onClick={() => void decide(item, 'rejected')}
+                      className="rounded-xl border border-red-200 px-4 py-2 text-sm font-semibold text-red-700 disabled:opacity-50"
+                    >
+                      Refuser
+                    </button>
+                  </div>
+                </div>
+              )}
+            </article>
+          )
+        })}
       </div>
     </main>
   )
 }
-
 export default AdminContentPage
-

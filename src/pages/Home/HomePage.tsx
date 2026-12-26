@@ -1,3 +1,4 @@
+﻿import { Link } from 'react-router-dom'
 import {
   ArrowRight,
   BookOpen,
@@ -29,8 +30,7 @@ const spaces = [
   },
   {
     icon: Library,
-
-    title: 'BAibliothèque',
+    title: 'Bibliothèque',
     description: 'Explore une collection de livres, documents et ressources.',
     label: 'Ressources',
     href: '/bibliotheque',
@@ -58,35 +58,35 @@ const spaces = [
   },
 ]
 
-function App() {
+function HomePage() {
   return (
-    <div className="min-h-screen bg-[#f8fafc] text-slate-900">
-      <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-xl">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-          <a href="#" className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-950 text-white">
+    <div className="min-h-screen bg-slate-50 text-slate-900">
+      <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-4">
+          <Link to="/" className="flex items-center gap-3">
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-950 text-white">
               <Code2 size={22} />
-            </div>
-            <div>
-              <p className="text-lg font-bold tracking-tight">C31<span className="text-indigo-600">.</span></p>
-              <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-500">
-                Learning community
-              </p>
-            </div>
-          </a>
+            </span>
+            <span>
+              <span className="block text-lg font-bold">C31<span className="text-indigo-600">.</span></span>
+              <span className="block text-[10px] font-semibold uppercase tracking-widest text-slate-500">
+                Communauté d’apprentissage
+              </span>
+            </span>
+          </Link>
 
-          <nav className="hidden items-center gap-8 text-sm font-medium text-slate-600 lg:flex">
-            <a href="#espaces" className="transition hover:text-indigo-600">Découvrir</a>
-            <a href="#programme" className="transition hover:text-indigo-600">Programme</a>
-            <a href="#communaute" className="transition hover:text-indigo-600">Communauté</a>
+          <nav className="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
+            <a href="#espaces" className="hover:text-indigo-600">Découvrir</a>
+            <a href="#programme" className="hover:text-indigo-600">Programme</a>
+            <a href="#communaute" className="hover:text-indigo-600">Communauté</a>
           </nav>
 
-          <a
-            href="#espaces"
+          <Link
+            to="/programme"
             className="rounded-xl bg-slate-950 px-5 py-3 text-sm font-semibold text-white transition hover:bg-indigo-700"
           >
             Explorer la plateforme
-          </a>
+          </Link>
         </div>
       </header>
 
@@ -95,14 +95,14 @@ function App() {
           <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-indigo-200/40 blur-3xl" />
           <div className="absolute -bottom-40 -left-20 h-96 w-96 rounded-full bg-blue-100/60 blur-3xl" />
 
-          <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-6 py-24 lg:grid-cols-[1.15fr_0.85fr] lg:py-32">
+          <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-6 py-20 lg:grid-cols-[1.15fr_0.85fr] lg:py-28">
             <div>
               <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-white px-4 py-2 text-xs font-semibold text-indigo-700 shadow-sm">
                 <Sparkles size={15} />
-                L'espace collaboratif de la promotion C31
+                L’espace collaboratif de la promotion C31
               </div>
 
-              <h1 className="max-w-3xl text-5xl font-bold leading-[1.08] tracking-tight sm:text-6xl lg:text-7xl">
+              <h1 className="max-w-3xl text-5xl font-bold leading-tight tracking-tight sm:text-6xl lg:text-7xl">
                 Apprendre.
                 <br />
                 Comprendre.
@@ -119,14 +119,14 @@ function App() {
               <div className="mt-10 flex flex-wrap gap-4">
                 <a
                   href="#espaces"
-                  className="inline-flex items-center gap-3 rounded-xl bg-indigo-600 px-6 py-4 font-semibold text-white shadow-lg shadow-indigo-200 transition hover:-translate-y-0.5 hover:bg-indigo-700"
+                  className="inline-flex items-center gap-3 rounded-xl bg-indigo-600 px-6 py-4 font-semibold text-white shadow-lg transition hover:bg-indigo-700"
                 >
                   Découvrir les espaces
                   <ArrowRight size={18} />
                 </a>
                 <a
                   href="#programme"
-                  className="rounded-xl border border-slate-200 bg-white px-6 py-4 font-semibold text-slate-700 transition hover:border-indigo-200 hover:text-indigo-700"
+                  className="rounded-xl border border-slate-200 bg-white px-6 py-4 font-semibold text-slate-700 hover:border-indigo-200 hover:text-indigo-700"
                 >
                   Voir le programme
                 </a>
@@ -139,7 +139,7 @@ function App() {
             </div>
 
             <div className="relative">
-              <div className="rounded-3xl border border-white bg-white/80 p-6 shadow-2xl shadow-slate-200/70 backdrop-blur">
+              <div className="rounded-3xl border border-white bg-white/90 p-6 shadow-2xl shadow-slate-200/70">
                 <div className="flex items-center justify-between border-b border-slate-100 pb-5">
                   <div>
                     <p className="text-sm font-bold">Bienvenue dans C31</p>
@@ -180,37 +180,31 @@ function App() {
                   </p>
                 </div>
               </div>
-              <div className="absolute -bottom-5 -right-4 -z-10 h-40 w-40 rounded-full bg-indigo-200/60 blur-2xl" />
             </div>
           </div>
         </section>
 
-        <section id="espaces" className="mx-auto max-w-7xl px-6 py-24">
-          <div className="mb-12 flex flex-col justify-between gap-5 md:flex-row md:items-end">
-            <div>
-              <p className="text-sm font-bold uppercase tracking-[0.2em] text-indigo-600">
-                Explorer
-              </p>
-              <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
-                Tout ce dont tu as besoin.
-              </h2>
-              <p className="mt-4 max-w-xl leading-7 text-slate-500">
-                Des espaces complémentaires pour retrouver les contenus,
-                développer tes compétences et partager avec la promotion.
-              </p>
-            </div>
-            <span className="text-sm font-medium text-slate-400">Les espaces de C31</span>
+        <section id="espaces" className="mx-auto max-w-7xl px-6 py-20">
+          <div className="mb-12">
+            <p className="text-sm font-bold uppercase tracking-widest text-indigo-600">Explorer</p>
+            <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
+              Tout ce dont tu as besoin.
+            </h2>
+            <p className="mt-4 max-w-xl leading-7 text-slate-500">
+              Des espaces complémentaires pour retrouver les contenus,
+              développer tes compétences et partager avec la promotion.
+            </p>
           </div>
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {spaces.map((space) => {
+            {spaces.map(space => {
               const Icon = space.icon
 
               return (
-                <a
+                <Link
                   key={space.title}
-                  href={space.href}
-                  className="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl hover:shadow-slate-200/60"
+                  to={space.href}
+                  className="group rounded-2xl border border-slate-200 bg-white p-7 transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl"
                 >
                   <div className="mb-7 flex items-center justify-between">
                     <div className="rounded-xl bg-indigo-50 p-3 text-indigo-600 transition group-hover:bg-indigo-600 group-hover:text-white">
@@ -222,10 +216,8 @@ function App() {
                     {space.label}
                   </p>
                   <h3 className="mt-2 text-xl font-bold">{space.title}</h3>
-                  <p className="mt-3 text-sm leading-6 text-slate-500">
-                    {space.description}
-                  </p>
-                </a>
+                  <p className="mt-3 text-sm leading-6 text-slate-500">{space.description}</p>
+                </Link>
               )
             })}
           </div>
@@ -234,24 +226,23 @@ function App() {
         <section id="programme" className="border-y border-slate-200 bg-white">
           <div className="mx-auto grid max-w-7xl gap-10 px-6 py-20 md:grid-cols-2 md:items-center">
             <div>
-              <p className="text-sm font-bold uppercase tracking-[0.2em] text-indigo-600">
+              <p className="text-sm font-bold uppercase tracking-widest text-indigo-600">
                 Programme Holberton
               </p>
               <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
                 Retrouver le programme. Préserver les connaissances.
               </h2>
               <p className="mt-5 leading-8 text-slate-600">
-                Un espace dédié aux projets, tâches et ressources de la
-                promotion, avec une distinction claire entre les contenus
-                originaux et les ressources pédagogiques créées par la communauté.
+                Un espace dédié aux projets, tâches et ressources de la promotion,
+                avec une distinction claire entre les contenus originaux et les
+                ressources pédagogiques créées par la communauté.
               </p>
-              <a href="#espaces" className="mt-7 inline-flex items-center gap-2 font-semibold text-indigo-600 hover:text-indigo-800">
-                Explorer les espaces <ArrowRight size={18} />
-              </a>
+              <Link to="/programme" className="mt-7 inline-flex items-center gap-2 font-semibold text-indigo-600 hover:text-indigo-800">
+                Explorer le programme <ArrowRight size={18} />
+              </Link>
             </div>
 
             <div className="rounded-3xl bg-slate-950 p-8 text-white sm:p-10">
-	    A
               <Code2 size={32} className="text-indigo-300" />
               <p className="mt-8 text-2xl font-bold">Le savoir se partage.</p>
               <p className="mt-3 leading-7 text-slate-300">
@@ -279,9 +270,9 @@ function App() {
               Une plateforme collaborative qui évolue grâce aux connaissances,
               aux ressources et aux contributions de la promotion C31.
             </p>
-            <a href="#espaces" className="mt-8 inline-flex items-center gap-2 rounded-xl bg-slate-950 px-6 py-4 font-semibold text-white transition hover:bg-indigo-700">
-              Découvrir la plateforme <ArrowRight size={18} />
-            </a>
+            <Link to="/contributions" className="mt-8 inline-flex items-center gap-2 rounded-xl bg-slate-950 px-6 py-4 font-semibold text-white transition hover:bg-indigo-700">
+              Participer aux contributions <ArrowRight size={18} />
+            </Link>
           </div>
         </section>
       </main>
@@ -299,4 +290,4 @@ function App() {
   )
 }
 
-export default App
+export default HomePage

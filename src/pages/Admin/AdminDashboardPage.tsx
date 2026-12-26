@@ -1,14 +1,16 @@
-﻿import { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
   BookOpen, Library, Brain, Compass, Users, GraduationCap,
-  ArrowRight, RefreshCw
+  ArrowRight, RefreshCw, ClipboardList
 } from 'lucide-react'
 import { supabase } from '../../lib/supabase'
 import { useAuth } from '../../hooks/useAuth'
 
 const sections = [
   { id: 'cours', title: 'Cours et leçons', description: 'Créer les cours et organiser leurs sections.', table: 'learning_courses', icon: GraduationCap, path: '/administration/cours' },
+  { id: 'exercices', title: 'Exercices et évaluations', description: 'Créer les activités, gérer les corrigés et les barèmes.', table: 'learning_exercises', icon: ClipboardList, path: '/administration/exercices' },
+  { id: 'competences', title: 'Référentiel de compétences', description: 'Gérer les 65 compétences et leurs critères de réussite.', table: 'learning_competencies', icon: GraduationCap, path: '/administration/competences' },
   { id: 'bibliotheque', title: 'Bibliothèque', description: 'Gérer les livres, PDF, vidéos et ressources.', table: 'library_items', icon: Library },
   { id: 'guides', title: 'Guides et documentation', description: 'Créer les guides et explications pédagogiques.', table: 'guides', icon: BookOpen },
   { id: 'glossaire', title: 'Glossaire', description: 'Gérer les termes et acronymes.', table: 'glossary_terms', icon: Brain },
@@ -16,40 +18,51 @@ const sections = [
   { id: 'contributions', title: 'Contributions', description: 'Examiner et modérer les propositions étudiantes.', table: 'contributions', icon: Users },
 ]
 
+async function fetchCounts() {
+  const client = supabase
+  if (!client) return null
+
+  return Promise.all(
+    sections.map(async section => {
+      const { count, error } = await client
+        .from(section.table)
+        .select('*', { count: 'exact', head: true })
+
+      return { id: section.id, count: count ?? 0, error: error?.message ?? null }
+    }),
+  )
+}
+
 function AdminDashboardPage() {
   const { user, loading: authLoading, isAdmin } = useAuth()
   const [counts, setCounts] = useState<Record<string, number>>({})
-  const [loading, setLoading] = useState(true)
+  const [loading, setLoading] = useState(() => Boolean(supabase))
   const [error, setError] = useState('')
-
-  async function loadCounts() {
-    if (!supabase || !isAdmin) return
-    setLoading(true)
-    setError('')
-
-    const results = await Promise.all(
-      sections.map(async section => {
-        const { count, error: queryError } = await (supabase as any)
-          .from(section.table)
-          .select('*', { count: 'exact', head: true })
-
-        return { id: section.id, count: count ?? 0, error: queryError }
-      }),
-    )
-
-    const failed = results.find(result => result.error)
-    if (failed) setError(failed.error.message)
-
-    setCounts(Object.fromEntries(results.map(result => [result.id, result.count])))
-    setLoading(false)
-  }
+  const [version, setVersion] = useState(0)
 
   useEffect(() => {
-    if (!authLoading && isAdmin) loadCounts()
-    else if (!authLoading) setLoading(false)
-  }, [authLoading, isAdmin])
+    if (authLoading || !isAdmin) return
 
-  if (authLoading || loading) {
+    let cancelled = false
+
+    fetchCounts().then(results => {
+      if (cancelled || !results) return
+      setError(results.find(result => result.error)?.error ?? '')
+      setCounts(Object.fromEntries(results.map(result => [result.id, result.count])))
+      setLoading(false)
+    })
+
+    return () => {
+      cancelled = true
+    }
+  }, [authLoading, isAdmin, version])
+
+  function refresh() {
+    setLoading(Boolean(supabase))
+    setVersion(current => current + 1)
+  }
+
+  if (authLoading || (isAdmin && loading)) {
     return <main className="mx-auto max-w-7xl px-5 py-12">Chargement de l'administration...</main>
   }
 
@@ -71,7 +84,7 @@ function AdminDashboardPage() {
           <h1 className="mt-2 text-3xl font-bold text-slate-950">Centre d'administration</h1>
           <p className="mt-2 text-slate-600">Gère les contenus et la vie de la plateforme C31.</p>
         </div>
-        <button onClick={loadCounts} className="inline-flex items-center gap-2 rounded-xl border px-4 py-3 text-sm font-semibold">
+        <button onClick={refresh} className="inline-flex items-center gap-2 rounded-xl border px-4 py-3 text-sm font-semibold">
           <RefreshCw size={16} /> Actualiser
         </button>
       </header>

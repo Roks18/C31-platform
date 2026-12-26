@@ -1,41 +1,23 @@
-﻿import {
-  createContext,
+import {
   useCallback,
   useEffect,
   useMemo,
   useState,
   type ReactNode,
 } from 'react'
-import type { Session, User } from '@supabase/supabase-js'
+import type { Session } from '@supabase/supabase-js'
 import { supabase } from '../lib/supabase'
-
-type AuthResult = {
-  error: string | null
-}
-
-type AuthContextType = {
-  user: User | null
-  session: Session | null
-  loading: boolean
-  role: string | null
-  isAdmin: boolean
-  signIn: (email: string, password: string) => Promise<AuthResult>
-  signUp: (email: string, password: string, displayName: string) => Promise<AuthResult>
-  signOut: () => Promise<AuthResult>
-}
-
-export const AuthContext = createContext<AuthContextType | null>(null)
+import { AuthContext } from './authContextObject'
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null)
-  const [loading, setLoading] = useState(true)
-  const [role, setRole] = useState<string | null>(null)
+  const [loading, setLoading] = useState(() => Boolean(supabase))
+  const [loadedRole, setLoadedRole] = useState<{ userId: string; role: string | null } | null>(null)
+  const userId = session?.user.id
+  const role = loadedRole && loadedRole.userId === userId ? loadedRole.role : null
 
   useEffect(() => {
-    if (!supabase) {
-      setLoading(false)
-      return
-    }
+    if (!supabase) return
 
     let mounted = true
 
@@ -61,31 +43,23 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, [])
 
   useEffect(() => {
+    if (!supabase || !userId) return
+
     let mounted = true
 
-    async function loadRole() {
-      if (!supabase || !session?.user) {
-        setRole(null)
-        return
-      }
-
-      const { data, error } = await supabase
-        .from('profiles')
-        .select('role')
-        .eq('id', session.user.id)
-        .maybeSingle()
-
-      if (!mounted) return
-
-      setRole(error ? null : data?.role ?? null)
-    }
-
-    loadRole()
+    supabase
+      .from('profiles')
+      .select('role')
+      .eq('id', userId)
+      .maybeSingle()
+      .then(({ data, error }) => {
+        if (mounted) setLoadedRole({ userId, role: error ? null : data?.role ?? null })
+      })
 
     return () => {
       mounted = false
     }
-  }, [session?.user.id])
+  }, [userId])
 
   const signIn = useCallback(async (email: string, password: string) => {
     if (!supabase) return { error: 'Supabase n’est pas configuré.' }

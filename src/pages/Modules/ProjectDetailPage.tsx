@@ -25,12 +25,7 @@ type Task = {
   html_content: string | null;
 };
 
-function cleanTitle(value: string) {
-  return value
-    .replace(/^(Project|Task):\s*/i, "")
-    .replace(/\s*\|\s*Holberton.*$/i, "")
-    .trim();
-}
+
 
 function extractMarkdown(html: string): string {
   const doc = new DOMParser().parseFromString(html, "text/html");
@@ -263,7 +258,7 @@ export default function ProjectDetailPage() {
           </p>
 
           <h1 className="mt-3 text-3xl font-bold tracking-tight text-slate-900">
-            {cleanTitle(project.title_original)}
+            {project.title_original}
           </h1>
 
           <p className="mt-4 text-sm text-slate-500">
@@ -337,7 +332,7 @@ export default function ProjectDetailPage() {
                         Tâche #{task.holberton_id}
                       </p>
                       <h3 className="mt-1 text-lg font-bold text-slate-900">
-                        {cleanTitle(task.title_original)}
+                        {task.title_original}
                       </h3>
                     </div>
                   </div>
@@ -396,3 +391,4 @@ export default function ProjectDetailPage() {
     </main>
   );
 }
+

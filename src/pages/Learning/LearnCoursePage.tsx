@@ -33,7 +33,6 @@ type Exercise = {
   prompt: string;
   options: string[];
   instructions: string | null;
-  expected_output: string | null;
   evaluation_mode: string;
   rubric: unknown[];
   max_score: number | null;
@@ -134,7 +133,7 @@ export default function LearnCoursePage() {
         const { data, error: exerciseError } = await supabase
           .from("learning_exercises")
           .select(
-            "id,section_id,position,exercise_type,title,prompt,options,instructions,expected_output,evaluation_mode,rubric,max_score,time_limit_minutes,allow_hints,hints"
+            "id,section_id,position,exercise_type,title,prompt,options,instructions,evaluation_mode,rubric,max_score,time_limit_minutes,allow_hints,hints"
           )
           .in("section_id", sectionIds)
           .eq("status", "published")
@@ -380,7 +379,7 @@ export default function LearnCoursePage() {
                             name={exercise.id}
                             value={option}
                             checked={answers[exercise.id] === option}
-                            disabled={!!result?.correct || result?.correct === false}
+                            disabled={result?.correct === true || !!result?.submitted}
                             onChange={() =>
                               setAnswers((old) => ({
                                 ...old,
@@ -464,7 +463,7 @@ export default function LearnCoursePage() {
                   <button
                     type="button"
                     onClick={() => submitExercise(exercise)}
-                    disabled={sending === exercise.id || !!result?.submitted || (isQcm && typeof result?.correct === "boolean")}
+                    disabled={sending === exercise.id || !!result?.submitted || (isQcm && result?.correct === true)}
                     className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     {sending === exercise.id ? (
@@ -524,3 +523,4 @@ export default function LearnCoursePage() {
     </main>
   );
 }
+

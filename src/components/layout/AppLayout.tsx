@@ -1,7 +1,7 @@
 ﻿import { Link, Outlet, useLocation } from 'react-router-dom'
 import {
   Code2, Home, BookOpen, GraduationCap, Library,
-  Compass, Brain, MessageCircle, Users, User,
+  Compass, Brain, Search, MessageCircle, Users, User,
   LogOut, LogIn, ShieldCheck
 } from 'lucide-react'
 import { useAuth } from '../../hooks/useAuth'
@@ -10,6 +10,7 @@ const navigation = [
   { label: 'Accueil', path: '/', icon: Home },
   { label: 'Programme', path: '/programme', icon: GraduationCap },
   { label: 'Apprendre', path: '/apprendre', icon: BookOpen },
+  { label: 'Recherche', path: '/recherche', icon: Search },
   { label: 'Bibliothèque', path: '/bibliotheque', icon: Library },
   { label: 'Explorer', path: '/explorer', icon: Compass },
   { label: 'Comprendre', path: '/comprendre', icon: Brain },
@@ -101,7 +102,7 @@ function AppLayout() {
             const active =
               location.pathname === item.path ||
               (item.path === '/programme' && location.pathname.startsWith('/programme/')) ||
-              (item.path === '/administration/cours' && location.pathname.startsWith('/administration'))
+              (item.path === '/administration' && location.pathname.startsWith('/administration'))
 
             return (
               <Link
@@ -136,4 +137,6 @@ function AppLayout() {
 }
 
 export default AppLayout
+
+
 

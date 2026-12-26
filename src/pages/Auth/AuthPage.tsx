@@ -1,4 +1,4 @@
-﻿import { useState } from 'react'
+﻿import { useEffect, useState, type FormEvent } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import {
   ArrowLeft, LockKeyhole, Mail, UserRound
@@ -20,30 +20,60 @@ function AuthPage() {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
   const [success, setSuccess] = useState('')
+  const [isRecovery, setIsRecovery] = useState(false)
 
-  const title = isForgot
-    ? 'Réinitialiser le mot de passe'
-    : isSignup
-      ? 'Créer un compte'
-      : 'Bienvenue sur C31'
+  useEffect(() => {
+    if (!supabase) return
 
-  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
+    const { data: { subscription } } = supabase.auth.onAuthStateChange(event => {
+      if (event === 'PASSWORD_RECOVERY') {
+        setIsRecovery(true)
+        setError('')
+        setSuccess('')
+      }
+    })
+
+    return () => subscription.unsubscribe()
+  }, [])
+
+  const title = isRecovery
+    ? 'Choisir un nouveau mot de passe'
+    : isForgot
+      ? 'Réinitialiser le mot de passe'
+      : isSignup
+        ? 'Créer un compte'
+        : 'Bienvenue sur C31'
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     setError('')
     setSuccess('')
     setLoading(true)
 
     try {
-      if (isForgot) {
-        if (!supabase) {
-          setError('La connexion à la base de données n’est pas configurée.')
+      if (!supabase && (isForgot || isRecovery)) {
+        setError('La connexion à la base de données n’est pas configurée.')
+        return
+      }
+
+      if (isRecovery && supabase) {
+        const { error: updateError } = await supabase.auth.updateUser({ password })
+
+        if (updateError) {
+          setError(updateError.message)
           return
         }
 
-        const { error: resetError } =
-          await supabase.auth.resetPasswordForEmail(email, {
-            redirectTo: `${window.location.origin}/connexion`,
-          })
+        setSuccess('Ton mot de passe a été modifié.')
+        setIsRecovery(false)
+        navigate('/mon-espace')
+        return
+      }
+
+      if (isForgot && supabase) {
+        const { error: resetError } = await supabase.auth.resetPasswordForEmail(email, {
+          redirectTo: `${window.location.origin}/connexion`,
+        })
 
         if (resetError) setError(resetError.message)
         else setSuccess('Si cette adresse possède un compte, un e-mail de réinitialisation sera envoyé.')
@@ -93,16 +123,18 @@ function AuthPage() {
           </h1>
 
           <p className="mt-2 text-sm leading-6 text-slate-500">
-            {isForgot
-              ? 'Indique ton adresse e-mail pour recevoir un lien de réinitialisation.'
-              : isSignup
-                ? 'Rejoins ton espace personnel et retrouve ta progression.'
-                : 'Connecte-toi pour retrouver tes favoris et ta progression.'}
+            {isRecovery
+              ? 'Saisis ton nouveau mot de passe pour terminer la récupération du compte.'
+              : isForgot
+                ? 'Indique ton adresse e-mail pour recevoir un lien de réinitialisation.'
+                : isSignup
+                  ? 'Rejoins ton espace personnel et retrouve ta progression.'
+                  : 'Connecte-toi pour retrouver tes favoris et ta progression.'}
           </p>
         </div>
 
         <form onSubmit={handleSubmit} className="mt-8 space-y-5">
-          {isSignup && (
+          {isSignup && !isRecovery && (
             <div>
               <label htmlFor="displayName" className="mb-2 block text-sm font-medium text-slate-700">
                 Nom affiché
@@ -124,29 +156,31 @@ function AuthPage() {
             </div>
           )}
 
-          <div>
-            <label htmlFor="email" className="mb-2 block text-sm font-medium text-slate-700">
-              Adresse e-mail
-            </label>
-            <div className="relative">
-              <Mail className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" size={18} />
-              <input
-                id="email"
-                type="email"
-                required
-                autoComplete="email"
-                value={email}
-                onChange={event => setEmail(event.target.value)}
-                placeholder="toi@exemple.fr"
-                className="w-full rounded-xl border border-slate-200 py-3 pl-10 pr-4 text-sm outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
-              />
+          {isForgot && !isRecovery && (
+            <div>
+              <label htmlFor="email" className="mb-2 block text-sm font-medium text-slate-700">
+                Adresse e-mail
+              </label>
+              <div className="relative">
+                <Mail className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" size={18} />
+                <input
+                  id="email"
+                  type="email"
+                  required
+                  autoComplete="email"
+                  value={email}
+                  onChange={event => setEmail(event.target.value)}
+                  placeholder="toi@exemple.fr"
+                  className="w-full rounded-xl border border-slate-200 py-3 pl-10 pr-4 text-sm outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
+                />
+              </div>
             </div>
-          </div>
+          )}
 
           {!isForgot && (
             <div>
               <label htmlFor="password" className="mb-2 block text-sm font-medium text-slate-700">
-                Mot de passe
+                {isRecovery ? 'Nouveau mot de passe' : 'Mot de passe'}
               </label>
               <div className="relative">
                 <LockKeyhole className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" size={18} />
@@ -155,7 +189,7 @@ function AuthPage() {
                   type="password"
                   required
                   minLength={8}
-                  autoComplete={isSignup ? 'new-password' : 'current-password'}
+                  autoComplete={isSignup || isRecovery ? 'new-password' : 'current-password'}
                   value={password}
                   onChange={event => setPassword(event.target.value)}
                   placeholder="8 caractères minimum"
@@ -184,15 +218,17 @@ function AuthPage() {
           >
             {loading
               ? 'Patiente...'
-              : isForgot
-                ? 'Envoyer le lien'
-                : isSignup
-                  ? 'Créer mon compte'
-                  : 'Me connecter'}
+              : isRecovery
+                ? 'Enregistrer le nouveau mot de passe'
+                : isForgot
+                  ? 'Envoyer le lien'
+                  : isSignup
+                    ? 'Créer mon compte'
+                    : 'Me connecter'}
           </button>
         </form>
 
-        {!isForgot && (
+        {!isForgot && !isRecovery && (
           <div className="mt-5 text-center">
             <Link to="/mot-de-passe-oublie" className="text-sm text-indigo-600 hover:underline">
               Mot de passe oublié ?
@@ -201,7 +237,7 @@ function AuthPage() {
         )}
 
         <div className="mt-7 border-t border-slate-100 pt-6 text-center text-sm text-slate-500">
-          {isForgot ? (
+          {isForgot || isRecovery ? (
             <Link to="/connexion" className="font-semibold text-indigo-600 hover:underline">
               Retour à la connexion
             </Link>
